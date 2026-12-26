@@ -1,0 +1,1817 @@
+{
+ "stories": [
+  {
+   "kind": "case",
+   "id": "demonetisation-2016",
+   "tab": "in-liquidity",
+   "kicker": "India · Liquidity",
+   "title": "India abolished most of its cash, and then printed it again",
+   "dek": "At eight in the evening on 8 November 2016 the prime minister went on television to say that most of the money in the country would stop being money at midnight. The idea was to catch people with sacks of undeclared cash. Nearly all of the cash came back to the banks. The sacks, presumably, were reused.",
+   "from": "2010-03",
+   "to": "2026-09",
+   "stats": [
+    {
+     "value": "{pch:CURRENCY@2016-03-31..2017-03-31|spct0}",
+     "label": "cash in circulation, March 2016 to March 2017"
+    },
+    {
+     "value": "{v:CASHGDP@2016-03-31|pct1} to {v:CASHGDP@2017-03-31|pct1}",
+     "label": "cash as a share of GDP, the same two dates"
+    },
+    {
+     "value": "{min:IIPBIKEY@2016-11..2017-03|pct0}",
+     "label": "output of motorbikes and other non-car vehicles in {mind:IIPBIKEY@2016-11..2017-03}, against a year before"
+    },
+    {
+     "value": "{v:CASHGDP@2026-03-31|pct1}",
+     "label": "cash as a share of GDP in March 2026"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Four hours' notice",
+     "body": [
+      "India had two large notes, for ₹500 and ₹1,000. The larger one was worth about fifteen dollars. Together they were 86% of all the cash in circulation. Narendra Modi announced that after midnight they could be paid into a bank but not spent.",
+      "There were three reasons. People who hid income from the tax office were thought to keep it in big notes. Some of the notes were forged. And a country that paid by card and phone would be easier to tax. If the hidden money could not be explained to a bank clerk, its owners would have to burn it."
+     ]
+    },
+    {
+     "title": "The queue",
+     "body": [
+      "The weak point was the replacement. It had been kept secret, so too little of it had been printed. The new ₹2,000 note was a different size and did not fit the cash machines, which had to be adjusted one at a time. For weeks a person could take ₹2,500 a day from a machine that had been adjusted, if it had anything in it.",
+      "At the end of March 2016 there was ₹{v:CURRENCY@2016-03-31|num1} trillion of cash in circulation. A year later, after months of printing, there was ₹{v:CURRENCY@2017-03-31|num1} trillion. In all the years since 1990 it is the only time that the figure has gone down."
+     ],
+     "chart": {
+      "title": "Cash, with a bite taken out",
+      "from": "2008-03",
+      "to": "2026-04",
+      "series": [
+       {
+        "id": "CURRENCY",
+        "name": "Cash in circulation at the end of March, ₹ trillion",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2017-03",
+        "label": "After the ban"
+       }
+      ],
+      "caption": "One dip, then two years to get back on the old path. The line today shows no sign that anything happened.",
+      "link": [
+       "#in-economy?s=payments",
+       "India economy: digital payments"
+      ]
+     }
+    },
+    {
+     "title": "What people stopped buying",
+     "body": [
+      "Most Indians were paid in cash and paid in cash. A motorbike was often bought with a bundle of it. In December 2016 the output of two-wheelers and other vehicles that are not cars was {min:IIPBIKEY@2016-11..2017-03|pct0a} lower than a year before. It was still falling in February.",
+      "The economy as a whole slowed from {v:GDPY@2016-07|pct1} in the summer of 2016 to {v:GDPY@2017-01|pct1} in the first quarter of 2017 and {v:GDPY@2017-07|pct1} by the third. Not all of that was the ban, because a new national sales tax arrived in July 2017. The figures also probably missed part of the damage. Small businesses that deal in cash are the ones that statisticians find hardest to count."
+     ],
+     "chart": {
+      "title": "Motorbikes are a cash business",
+      "from": "2015-01",
+      "to": "2018-12",
+      "series": [
+       {
+        "id": "IIPBIKEY",
+        "name": "Output of two-wheelers and other vehicles that are not cars, change over a year",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "IIPY",
+        "name": "All industrial output",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2016-11",
+        "label": "Notes banned"
+       }
+      ],
+      "caption": "Blue hardly moves. Orange drops below zero for three months. The cost fell on whatever people bought with notes.",
+      "link": [
+       "#in-economy?s=autos",
+       "India economy: autos"
+      ]
+     }
+    },
+    {
+     "title": "The cash comes back",
+     "body": [
+      "The plan needed some of the money not to return. In August 2018 the Reserve Bank finished counting. Of ₹15.41 trillion in old notes, ₹15.31 trillion had been handed in, which is 99.3%. Either there had been very little hidden cash, or its owners knew somebody with a bank account.",
+      "The banks were stuffed. Deposits grew {pch:BKDEPY@2016-03-31..2017-03-31|pct0} in the year to March 2017 and loans grew {pch:BKLOANY@2016-03-31..2017-03-31|pct0}."
+     ],
+     "quote": "A tax dodge kept in banknotes turned out to be easy to turn into a deposit. It mostly took patience and a cousin."
+    },
+    {
+     "title": "The phone",
+     "body": [
+      "One thing did change. Shopkeepers who had never taken anything but notes put a printed square by the till, and customers paid by phone. The national payment system, UPI, had opened a few months before the ban. Nobody could have planned the timing better, and there is not much evidence that anybody had. In September 2026 it handled ₹{v:UPIV@2026-09|num1} trillion, against ₹{v:UPIV@2019-11|num1} trillion in November 2019, when the figures here begin.",
+      "But phones did not replace notes. India had ₹{v:CURRENCY@2026-03-31|num1} trillion of cash in March 2026, more than twice as much as on the evening of the speech. As a share of the economy it was {v:CASHGDP@2026-03-31|pct1}. Ten years earlier it had been {v:CASHGDP@2016-03-31|pct1}."
+     ],
+     "chart": {
+      "title": "Back where it started",
+      "from": "2012-03",
+      "to": "2026-04",
+      "series": [
+       {
+        "id": "CASHGDP",
+        "name": "Cash in circulation at the end of March, % of GDP",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2017-03",
+        "label": "After the ban"
+       },
+       {
+        "at": "2021-03",
+        "label": "Pandemic"
+       }
+      ],
+      "caption": "It falls by a third, recovers, jumps when people hoard notes in the pandemic, and ends within a whisker of where it began.",
+      "link": [
+       "#in-economy?s=payments",
+       "India economy: digital payments"
+      ]
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Cash is not just paper",
+     "body": "Some districts ran shorter of new notes than others, by the luck of where the lorries went. The authors compare them. Places with less cash had less work, less light at night and less lending, for a few months. Taken together, that is a loss of at least 2% of output in the last quarter of 2016.",
+     "cite": "Chodorow-Reich, Gopinath, Mishra and Narayanan (2020), *Cash and the Economy: Evidence from India's Demonetization*, Quarterly Journal of Economics."
+    },
+    {
+     "title": "It mostly missed its targets",
+     "body": "The author looks back after three years at hidden income, forged notes, the tax base and the move out of cash. The evidence of success is thin on each. The costs in jobs and output were real, though the loss of output seems to have been brief.",
+     "cite": "Lahiri (2020), *The Great Indian Demonetization*, Journal of Economic Perspectives."
+    },
+    {
+     "title": "A short shock can change a habit for good",
+     "body": "Shops that took up electronic payment when notes ran out kept using it after the notes came back, because their customers and neighbours had taken it up too. It worked best where some people were using it already.",
+     "cite": "Crouzet, Gupta and Mezzanotti (2023), *Shocks and Technology Adoption: Evidence from Electronic Payment Systems*, Journal of Political Economy."
+    }
+   ],
+   "sources": "Cash, deposits, loans and payments: Reserve Bank of India; GDP and industrial output: Ministry of Statistics and Programme Implementation; cash as a share of GDP is calculated from the two, using GDP of the year that ends on the same day. The count of returned notes is from the Reserve Bank's annual report for 2017-18, and the withdrawal limit from its circulars of November 2016. The share of notes withdrawn is from the first two studies above. One trillion rupees is one lakh crore. The output series for two-wheelers also covers trains, ships and aircraft. Its growth in the spring of 2021 is left out, because it was measured against the lockdown a year before, when factories were shut."
+  },
+  {
+   "kind": "case",
+   "id": "taper-tantrum-2013",
+   "tab": "in-external",
+   "kicker": "India · Balance of payments",
+   "title": "A sentence in Washington cost the rupee a seventh of its value",
+   "dek": "On 22 May 2013 Ben Bernanke told Congress that the Federal Reserve might, at one of its next few meetings, start to buy fewer bonds. He wasn't talking about India and it is unlikely that he was thinking about it. By September a dollar cost Indians {pch:USDM@2013-05..2013-09|pct0} more.",
+   "from": "2012-01",
+   "to": "2014-12",
+   "stats": [
+    {
+     "value": "₹{v:USDM@2013-05|num0} to ₹{v:USDM@2013-09|num0}",
+     "label": "to the dollar, May and September 2013 (monthly averages)"
+    },
+    {
+     "value": "${min:BOPCAN@2012-01..2013-12|num0a} billion",
+     "label": "the current account deficit in the last quarter of 2012"
+    },
+    {
+     "value": "{v:RATE3M@2013-06|pct1} to {v:RATE3M@2013-08|pct1}",
+     "label": "the three-month interest rate, June and August 2013"
+    },
+    {
+     "value": "${d:NRI@2013-08..2013-12|num0} billion",
+     "label": "extra deposits from Indians abroad, August to December 2013"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Living on other people's dollars",
+     "body": [
+      "For four years American interest rates had been close to nothing, and money had gone looking for something better. A good deal of it went to India. That was handy, because India was buying far more from the world than it sold. The gap is called the current account deficit, and somebody has to lend you the difference.",
+      "In the last quarter of 2012 the gap was ${min:BOPCAN@2012-01..2013-12|num0a} billion, a record at the time. Oil was dear. Indians had also been buying gold by the hundred tonnes, because inflation was high and gold felt safer than a bank. For the year to March 2013 the deficit was 4.8% of GDP. It had been about the most comfortable way possible to become dependent on strangers."
+     ],
+     "chart": {
+      "title": "The gap that somebody else has to fill",
+      "from": "2008-01",
+      "to": "2015-12",
+      "series": [
+       {
+        "id": "BOPCAN",
+        "name": "Current account balance, $ billion a quarter",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2012-10",
+        "label": "The worst quarter"
+       },
+       {
+        "at": "2013-04",
+        "label": "Bernanke speaks"
+       }
+      ],
+      "caption": "It gets worse for years and nobody minds. Then, in the summer of 2013, most of it closes in a single quarter. That is what running out of lenders looks like.",
+      "link": [
+       "#in-external?s=bop",
+       "India: balance of payments"
+      ]
+     }
+    },
+    {
+     "title": "The summer",
+     "body": [
+      "The money left first from places that needed it most and were easy to leave. A bank gave the group a name, the Fragile Five: India, Brazil, Indonesia, South Africa and Turkey. The rupee averaged {v:USDM@2013-05|num1} to the dollar in May, {v:USDM@2013-06|num1} in June and {v:USDM@2013-08|num1} in August.",
+      "The Reserve Bank sold dollars, ${v:RBIUSD@2013-07|num1a} billion of them in July. Its reserves fell from ${v:FXRES@2013-04|num0} billion in April to ${v:FXRES@2013-08|num0} billion in August. That is a lot of money, but the bigger problem with selling your reserves is that everybody can read the total."
+     ],
+     "chart": {
+      "title": "The price of a dollar, and the pile of them",
+      "from": "2012-06",
+      "to": "2014-12",
+      "series": [
+       {
+        "id": "USDM",
+        "name": "Rupees to the dollar",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "FXRES",
+        "name": "Foreign exchange reserves, $ billion",
+        "fmt": "num0",
+        "color": "var(--color-cool)",
+        "right": true
+       }
+      ],
+      "notes": [
+       {
+        "at": "2013-05",
+        "label": "Bernanke speaks"
+       },
+       {
+        "at": "2013-09",
+        "label": "Swap offer"
+       }
+      ],
+      "caption": "The lines pull apart from May to August 2013 and stop in September. The reserves then climb by more than they had lost.",
+      "link": [
+       "#in-liquidity",
+       "India: liquidity"
+      ]
+     }
+    },
+    {
+     "title": "Pulling every lever",
+     "body": [
+      "On 15 July the Reserve Bank raised the rate at which it lends to banks in a hurry from {v:MSF@2013-07-14|pct2} to {v:MSF@2013-07-15|pct2} in one go. It wanted to make rupees expensive to bet against. It also made them expensive to run a business with. The three-month rate went from {v:RATE3M@2013-06|pct1} in June to {v:RATE3M@2013-08|pct1} in August.",
+      "In August the government put the duty on gold up to 10%, the third rise in eight months. Indians have been getting gold past customs officers since there were customs officers, but imports did fall. None of it calmed anybody down. Each new measure told the market that the last one hadn't worked."
+     ],
+     "chart": {
+      "title": "Money gets dear in a hurry",
+      "from": "2012-06",
+      "to": "2014-12",
+      "series": [
+       {
+        "id": "RATE3M",
+        "name": "Three-month rate",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "Y10M",
+        "name": "10-year government bond",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2013-07",
+        "label": "Emergency rate up"
+       }
+      ],
+      "caption": "Short money normally costs about the same as long money or less. In August 2013 it cost three points more. That is what an emergency looks like.",
+      "link": [
+       "#in-rates?s=history",
+       "India rates: policy and credit"
+      ]
+     }
+    },
+    {
+     "title": "Ask the relatives",
+     "body": [
+      "Raghuram Rajan took over the Reserve Bank on 4 September. On his first day he announced, among other things, an offer to the banks. If they could get Indians living abroad to deposit dollars for three years or more, the Reserve Bank would insure the banks against the rupee falling, at a cut price of 3.5% a year.",
+      "It was a subsidy, and it worked like one. Banks were expected to raise about $10 billion. They raised $34 billion by the end of November, counting a second offer that let the banks themselves borrow abroad. Some lent wealthy customers the money to deposit. Deposits from Indians abroad rose from ${v:NRI@2013-08|num0} billion in August to ${v:NRI@2013-12|num0} billion in December. In November alone the Reserve Bank took in ${v:RBIUSD@2013-11|num0} billion.",
+      "There was some luck as well. On 18 September the Fed met, and decided to carry on buying bonds as before."
+     ],
+     "quote": "The rupee was knocked over by something that the Fed might do, and helped up when the Fed did not do it."
+    },
+    {
+     "title": "The real thing",
+     "body": [
+      "The Fed did start to cut its purchases, in December 2013. The rupee went from {v:USDM@2013-12|num1} to the dollar that month to {v:USDM@2014-01|num1} in January. Not much happened, because by then there wasn't much to be afraid of. The current account deficit was down to ${v:BOPCAN@2014-01|num1a} billion in the first quarter of 2014.",
+      "India drew a simple conclusion, which was to own a great many dollars. Its reserves were ${v:FXRES@2013-08|num0} billion at the low point and ${v:FXRES@2026-05|num0} billion in May 2026. The rupee has gone on losing value, to {v:USDM@2026-11|num1} in November 2026. But it has taken its time about it, and people can plan for slow."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "The easiest place to leave gets left first",
+     "body": "The authors ask why some countries were hit harder. It helped little to have sound budgets or high growth. Countries suffered more if money had poured in before, pushing up the currency and the deficit, and if their markets were large. Investors sell what they can sell.",
+     "cite": "Eichengreen and Gupta (2014), *Tapering Talk: The Impact of Expectations of Reduced Federal Reserve Security Purchases on Emerging Markets*, World Bank Policy Research Working Paper 6754."
+    },
+    {
+     "title": "The repairs are done beforehand",
+     "body": "A study of India in 2013 finds that most of the measures taken in the middle of the storm did little to calm it. What helps is boring and comes earlier: a small deficit, a large stock of reserves and lines of credit agreed in good times.",
+     "cite": "Basu, Eichengreen and Gupta (2014), *From Tapering to Tightening: The Impact of the Fed's Exit on India*, World Bank Policy Research Working Paper 7071."
+    },
+    {
+     "title": "A floating currency does not make you independent",
+     "body": "Textbooks say a country that lets its currency float can set its own interest rates. The author finds that credit and capital move with a worldwide cycle that American policy helps to drive, whatever the currency does. India in the summer of 2013 had a floating rupee, and an interest rate chosen with Washington in mind.",
+     "cite": "Rey (2015), *Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence*, NBER Working Paper 21162."
+    }
+   ],
+   "sources": "Rupee, reserves, dollar sales, deposits, policy rates and balance of payments: Reserve Bank of India; three-month and 10-year rates: OECD. The deficit as a share of GDP and the gold duty are from the government and the Reserve Bank; the terms of the swap offer from the Reserve Bank's circular of 6 September 2013; the total raised from the Finance Ministry's answer to parliament and press reports."
+  },
+  {
+   "kind": "case",
+   "id": "bad-loans-2018",
+   "tab": "in-banking",
+   "kicker": "India · Banking",
+   "title": "The day India's banks were told to count their bad loans",
+   "dek": "In 2015 Indian banks reported that {v:NPA@2015-03-31|pct1} of their loans had gone bad. The central bank thought this was optimistic and sent inspectors to look at the books. Three years later the figure was {v:NPA@2018-03-31|pct1}. Most of those loans had not suddenly got worse. People had stopped pretending.",
+   "from": "2004-03",
+   "to": "2025-03",
+   "stats": [
+    {
+     "value": "{v:NPA@2015-03-31|pct1} to {v:NPA@2018-03-31|pct1}",
+     "label": "share of bank loans that had gone bad, March 2015 and March 2018"
+    },
+    {
+     "value": "{v:NPAPUB@2018-03-31|pct1}",
+     "label": "the same share at government-owned banks in 2018. At private banks it was {v:NPAPRIV@2018-03-31|pct1}"
+    },
+    {
+     "value": "{v:ROAPUB@2018-03-31|pct2}",
+     "label": "profit of government-owned banks that year, as a share of their assets. It was a loss"
+    },
+    {
+     "value": "{v:NPA@2025-03-31|pct1}",
+     "label": "bad loans in March 2025"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The party",
+     "body": [
+      "In the middle of the 2000s India was growing fast, and everybody could see that it needed power stations, steel mills and roads. The banks lent. In the year to March 2006 bank loans grew by {v:BKLOANY:yoy@2006-03-31|pct0}. The government owned most of the banking system and was in favour of power stations.",
+      "Then the world economy fell over, permits took years, and some of the power stations turned out to have no coal. Companies that had borrowed to build things had half-built things and whole debts."
+     ],
+     "chart": {
+      "title": "Lending, year by year",
+      "from": "2000-03",
+      "to": "2026-04",
+      "series": [
+       {
+        "id": "BKLOANY",
+        "name": "Growth of bank loans over a year",
+        "fmt": "pct0",
+        "color": "var(--color-cool)",
+        "t": "yoy"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2006-03",
+        "label": "The boom"
+       },
+       {
+        "at": "2017-03",
+        "label": "The hangover"
+       }
+      ],
+      "caption": "Three years of growth near 30%, then a slide that lasts more than a decade. The jump in 2024 is partly a merger, which moved a large home lender's loans onto a bank's books.",
+      "link": [
+       "#in-banking?s=banks",
+       "India banking: banks"
+      ]
+     }
+    },
+    {
+     "title": "Extend and pretend",
+     "body": [
+      "When a borrower cannot pay, a bank has two choices. It can say so, set money aside for the loss and explain itself to its shareholders. Or it can give the borrower longer to pay, perhaps with a new loan to cover the interest on the old one, and call the whole thing healthy.",
+      "After 2008 the Reserve Bank allowed the second one, for a while, to help firms through the crisis. It was meant to be a bridge. A good many people moved in and lived on it. In March 2014 the banks were reporting {v:NPA@2014-03-31|pct1} of loans as bad."
+     ],
+     "quote": "A bad loan is embarrassing on the day you admit it, and expensive on every day that you don't."
+    },
+    {
+     "title": "The inspectors",
+     "body": [
+      "In 2015 the Reserve Bank, then run by Raghuram Rajan, ended the special treatment and began what it called an asset quality review. Its inspectors went through the banks' large loans and told them which ones to call bad.",
+      "The figure went from {v:NPA@2015-03-31|pct1} in March 2015 to {v:NPA@2016-03-31|pct1} a year later and {v:NPA@2018-03-31|pct1} in March 2018. At the government's banks it was {v:NPAPUB@2018-03-31|pct1}, about one rupee in seven."
+     ],
+     "chart": {
+      "title": "Bad loans come out of hiding",
+      "from": "2014-03",
+      "to": "2025-04",
+      "series": [
+       {
+        "id": "NPAPUB",
+        "name": "Government-owned banks, % of loans",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "NPAPRIV",
+        "name": "Private banks",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2016-03",
+        "label": "After the review"
+       },
+       {
+        "at": "2018-03",
+        "label": "The peak"
+       }
+      ],
+      "caption": "Orange nearly doubles in a single year. That is how long it takes to change a label. Paying for it takes most of a decade.",
+      "link": [
+       "#in-banking?s=banks",
+       "India banking: banks"
+      ]
+     }
+    },
+    {
+     "title": "The bill",
+     "body": [
+      "A bank that admits a loss must cover it. India's banks as a group lost money in the years to March 2018 and March 2019, and the government's banks lost {v:ROAPUB@2018-03-31|pct2a} of their assets in the first of them. They needed ₹3.2 trillion of new capital over five years, and most of it came from the government, which owned them. Taxpayers had paid for the power stations after all.",
+      "There was a new weapon too. A bankruptcy law passed in 2016 meant that the owners of a company that didn't pay could lose it. Indian tycoons had not generally thought of this as one of the risks.",
+      "Not much of the money came back. In the five years to March 2025 the government's banks wrote off loans of ₹{s:OFF5|num1} trillion and recovered ₹{s:BACK5|num1} trillion from loans that had been written off. A good part of the fall in bad loans is simply that they were crossed out."
+     ],
+     "chart": {
+      "title": "Who made money and who didn't",
+      "from": "2009-03",
+      "to": "2020-04",
+      "series": [
+       {
+        "id": "ROAPRIV",
+        "name": "Private banks, profit as % of assets",
+        "fmt": "pct1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "ROAPUB",
+        "name": "Government-owned banks",
+        "fmt": "pct1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2016-03",
+        "label": "After the review"
+       }
+      ],
+      "caption": "The lines start close together. Orange is sliding for years before the inspectors arrive, which is a hint that something was wrong. The table this comes from stops giving the split after 2020.",
+      "link": [
+       "#in-banking?s=profit",
+       "India banking: profit"
+      ]
+     }
+    },
+    {
+     "title": "Clean",
+     "body": [
+      "By March 2025 bad loans were {v:NPA@2025-03-31|pct1} of the total, and government banks at {v:NPAPUB@2025-03-31|pct1} were not far behind private ones at {v:NPAPRIV@2025-03-31|pct1}. Banks as a whole earned {v:ROA@2025-03-31|pct1} on their assets, more than before the trouble started.",
+      "It had taken ten years. In the meantime a lot of ordinary firms had found it hard to borrow, because their bank was busy. The numbers of 2014 looked much better than those of 2018. They described a much worse banking system."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Leniency spreads to the wrong firms",
+     "body": "The authors study India's special treatment of troubled loans after 2008. Weak banks used it to protect firms that were beyond help, not only those in passing difficulty. In places with many such firms, healthy ones got less credit.",
+     "cite": "Chari, Jain and Kulkarni (2021), *The Unholy Trinity: Regulatory Forbearance, Stressed Banks and Zombie Firms*, NBER Working Paper 28435."
+    },
+    {
+     "title": "Admitting the losses is only half the job",
+     "body": "The review doubled the bad loans that banks declared. The authors find that investors did not then rush to give them new capital. Banks that were short of it lent less and kept some hopeless borrowers going, and growth suffered. Honest accounts need money behind them.",
+     "cite": "Chopra, Subramanian and Tantri (2021), *Bank Cleanups, Capitalization, and Lending: Evidence from India*, Review of Financial Studies."
+    },
+    {
+     "title": "Japan had tried it first",
+     "body": "In the 1990s large Japanese banks kept lending to firms that could not pay. The authors call them zombies. Industries full of them created fewer jobs and became less productive, and healthy firms there invested less, because they had to compete with rivals that did not need to make a profit.",
+     "cite": "Caballero, Hoshi and Kashyap (2008), *Zombie Lending and Depressed Restructuring in Japan*, American Economic Review."
+    }
+   ],
+   "sources": "Bad loans, profits and lending: Reserve Bank of India, at the end of March each year. Bad loans are what the Reserve Bank calls gross non-performing assets. The new capital for government-owned banks, ₹3.19 trillion in the five years to March 2019, is from the Finance Ministry; loans written off and recovered are from its answers to parliament, added up here. One trillion rupees is one lakh crore."
+  },
+  {
+   "kind": "case",
+   "id": "lockdown-2020",
+   "tab": "in-economy",
+   "kicker": "India · Economy",
+   "title": "India stopped the economy with four hours' notice",
+   "dek": "On the evening of 24 March 2020 the prime minister told nearly 1.4 billion people to stay at home from midnight. It was one of the strictest lockdowns in the world. In the three months that followed the economy was nearly a quarter smaller than a year before. The people who had the least to do with the figures walked home.",
+   "from": "2019-01",
+   "to": "2022-06",
+   "stats": [
+    {
+     "value": "{v:GDPY@2020-04|pct1}",
+     "label": "GDP in April to June 2020, against a year before"
+    },
+    {
+     "value": "{v:IIPY@2020-04|pct0}",
+     "label": "industrial output in April 2020, against a year before"
+    },
+    {
+     "value": "{v:JOBDAYS@2020-10|num1} billion",
+     "label": "days of work paid for by the rural jobs scheme in 2020-21, up from {v:JOBDAYS@2019-10|num1} billion"
+    },
+    {
+     "value": "{v:FOODY@2020-04|pct1}",
+     "label": "food price inflation in the month when almost everything was shut"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Midnight again",
+     "body": [
+      "India had had about five hundred known cases. The government had watched Italy, looked at the number of its own hospital beds and decided not to wait. Narendra Modi spoke at eight in the evening, which regular viewers knew to be a bad sign. Trains stopped. Shops, factories and building sites closed.",
+      "In April 2020 industrial output was {v:IIPY@2020-04|pct0a} lower than a year before. For April to June as a whole GDP was down {v:GDPY@2020-04|pct1a} and household spending {v:CONSY@2020-04|pct1a}. No other quarter in the records comes close."
+     ],
+     "chart": {
+      "title": "Off, and on again",
+      "from": "2018-04",
+      "to": "2022-12",
+      "series": [
+       {
+        "id": "GDPY",
+        "name": "Real GDP, change over a year",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "CONSY",
+        "name": "Household spending after inflation",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-04",
+        "label": "Lockdown"
+       }
+      ],
+      "caption": "The leap a year later is mostly arithmetic. If you fall by a quarter and climb back, the climb looks like a boom.",
+      "link": [
+       "#in-economy?s=growth",
+       "India economy: growth"
+      ]
+     }
+    },
+    {
+     "title": "The long walk",
+     "body": [
+      "Indian cities are built, cleaned and fed by people from somewhere else. Many are paid by the day and sleep where they work. When the work stopped, so did the wage and often the bed. There were no trains or buses. So they walked, in some cases hundreds of miles, carrying children. Some died on the road.",
+      "The statistics hardly noticed them. Nobody had known how many there were, because no form had asked."
+     ],
+     "quote": "It is hard to stay at home when home is six hundred miles away."
+    },
+    {
+     "title": "A spade and a wage",
+     "body": [
+      "When they got home there was one thing waiting. A law from 2005 promised a hundred days of paid work a year to every rural household that asks, mostly digging ponds and mending roads. Clever people had been calling it a waste of money for years.",
+      "In 2020-21 it paid for {v:JOBDAYS@2020-10|num1} billion days of work, {pch:JOBDAYS@2019-10..2020-10|pct0} more than the year before. No one had to design it, vote for it or find the applicants. It is a rare example of a government having the right thing in the cupboard."
+     ],
+     "chart": {
+      "title": "The scheme that took the strain",
+      "from": "2018-04",
+      "to": "2026-03",
+      "series": [
+       {
+        "id": "JOBDAYS",
+        "name": "Days of work paid for by the rural jobs scheme, billion a year",
+        "fmt": "num1",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-10",
+        "label": "Lockdown year"
+       }
+      ],
+      "caption": "It rises by almost half in one year. As work comes back it falls again, which is what a safety net is supposed to do.",
+      "link": [
+       "#in-demographics?s=rural",
+       "India: rural jobs scheme"
+      ]
+     }
+    },
+    {
+     "title": "Two things that didn't fall",
+     "body": [
+      "One was the price of food. With most of the economy shut you would expect everything to get cheaper. Food prices in April 2020 were {v:FOODY@2020-04|pct1} higher than a year before. The harvest was fine. Getting it past the roadblocks was the trouble.",
+      "The other was the telephone. Payments through UPI fell by about a third between February and April 2020 and then took off. By November they were {pch:UPIV@2020-02..2020-11|pct0} higher than in February. People who had resisted for years found that they did not much want to touch a banknote."
+     ],
+     "chart": {
+      "title": "Payments by phone",
+      "from": "2019-11",
+      "to": "2021-12",
+      "series": [
+       {
+        "id": "UPIV",
+        "name": "UPI payments, ₹ trillion a month",
+        "fmt": "num1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-04",
+        "label": "Lockdown"
+       }
+      ],
+      "caption": "It dips for two months, and by June it is past its old record.",
+      "link": [
+       "#in-economy?s=payments",
+       "India economy: digital payments"
+      ]
+     }
+    },
+    {
+     "title": "Back, but later",
+     "body": [
+      "By the last quarter of 2020 GDP was a little above its level of a year before. In April to June 2022 it was {pch:GDPR@2019-04..2022-04|pct0} higher than in the same months of 2019. Before the virus India would have expected that much in little more than a year.",
+      "Whether it was worth it is not a question that a chart can answer. The lockdown bought time, and the worst wave came a year later anyway. What the numbers do show is who paid. The economy got its output back. A day's wage that wasn't earned in April 2020 was not earned in May either."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Stricter rules cost more, but not evenly",
+     "body": "In May 2020 India sorted its districts into red, orange and green. The authors looked at them from space. From May to July the strictest districts gave out 9% less light at night than the freest, which may mean about 6% less output. The gap was widest in May and shrank after that.",
+     "cite": "Beyer, Jain and Sinha (2023), *Lights Out? COVID-19 Containment Policies and Economic Activity*, Journal of Asian Economics."
+    },
+    {
+     "title": "The indirect damage may be the larger one",
+     "body": "Writing in mid-2020, the authors noted that death rates in poorer countries were lower than in rich ones, largely because people there are younger. They thought that the greatest harm could come from what the shutdowns did to poverty, health and schooling. India's terrible second wave came after they wrote.",
+     "cite": "Goldberg and Reed (2020), *The Effects of the Coronavirus Pandemic in Emerging Market and Developing Economies*, Brookings Papers on Economic Activity."
+    },
+    {
+     "title": "A jobs guarantee helps those who never use it",
+     "body": "When the rural scheme was rolled out district by district, private employers in the slack season had to compete for workers. The authors find that public work replaced private work about one for one, and that wages rose. So some of the gain went to labourers who never held one of its spades.",
+     "cite": "Imbert and Papp (2015), *Labor Market Effects of Social Programs: Evidence from India's Employment Guarantee*, American Economic Journal: Applied Economics."
+    }
+   ],
+   "sources": "GDP, household spending, industrial output and prices: Ministry of Statistics and Programme Implementation; UPI: Reserve Bank of India; days of work: Ministry of Rural Development, added up from its figures for each state and leaving out Telangana, which has none before 2020. A financial year runs from April to March. The account of the lockdown and of the migrants is from press reports and published studies."
+  },
+  {
+   "kind": "case",
+   "id": "capex-after-covid",
+   "tab": "in-fiscal",
+   "kicker": "India · Public finances and debt",
+   "title": "India came out of the pandemic with a huge deficit and spent it on roads",
+   "dek": "In 2020-21 India's central government borrowed {v:DEFICIT@2020-10|pct1} of GDP. After a year like that finance ministers usually cut the things that take longest to complain, which are roads and railways. This one did the reverse. Four years later the deficit had nearly halved and spending on building things had more than doubled.",
+   "from": "2012-04",
+   "to": "2026-03",
+   "stats": [
+    {
+     "value": "₹{v:CAPEX@2019-10|num1} to ₹{v:CAPEX@2024-10|num1} trillion",
+     "label": "central government investment, 2019-20 and 2024-25"
+    },
+    {
+     "value": "{v:DEFICIT@2020-10|pct1} to {v:DEFICIT@2025-10|pct1}",
+     "label": "deficit as a share of GDP, 2020-21 and 2025-26"
+    },
+    {
+     "value": "{pch:RAIL@2019-10..2024-10|spct0}",
+     "label": "freight carried by the railways, 2019-20 to 2024-25"
+    },
+    {
+     "value": "{v:INTREV@2025-10|pct0}",
+     "label": "of what the government collects goes on interest"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The usual way out",
+     "body": [
+      "A government that has borrowed too much has three choices. It can raise taxes, cut spending or wait. Cutting is the popular one, and it is easiest to cut what has not been built yet. A pension that is not paid produces a riot. A bridge that is not started produces nothing at all.",
+      "In the eight years to March 2020 India's central government put between {min:CAPEXGDP@2012-10..2019-10|pct1} and {max:CAPEXGDP@2012-10..2019-10|pct1} of GDP a year into investment. Then came the lockdown. Receipts fell, spending rose by {pch:GOVEXP@2019-10..2020-10|pct0}, and the deficit went to {v:DEFICIT@2020-10|pct1} of GDP."
+     ]
+    },
+    {
+     "title": "The other way",
+     "body": [
+      "In 2021 the finance minister, Nirmala Sitharaman, said that the money would go into roads, railways and the like, and that the deficit would come down slowly, to less than 4.5% of GDP by 2025-26. Finance ministers say this kind of thing. It is rarer for the numbers to follow. In 2025-26 it was {v:DEFICIT@2025-10|pct1}.",
+      "Investment by the central government was ₹{v:CAPEX@2020-10|num1} trillion in 2020-21, ₹{v:CAPEX@2022-10|num1} trillion two years later and ₹{v:CAPEX@2024-10|num1} trillion two years after that. As a share of GDP it went from {v:CAPEXGDP@2019-10|pct1} to {v:CAPEXGDP@2024-10|pct1}. From 2020-21 the deficit fell every single year."
+     ],
+     "chart": {
+      "title": "Less borrowing, more building",
+      "from": "2012-04",
+      "to": "2026-03",
+      "series": [
+       {
+        "id": "DEFICIT",
+        "name": "Deficit, % of GDP",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "CAPEXGDP",
+        "name": "Investment spending, % of GDP",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-10",
+        "label": "Pandemic year"
+       }
+      ],
+      "caption": "Orange comes down like a normal repair job. The odd part is that blue goes up while it happens.",
+      "link": [
+       "#in-fiscal?s=budget",
+       "India public finances: budget"
+      ]
+     }
+    },
+    {
+     "title": "How it was paid for",
+     "body": [
+      "Something else had to give, and it was subsidies. In the pandemic the government handed out free grain and settled old bills for food and fertiliser. Subsidies reached ₹{v:SUBSIDY@2020-10|num1} trillion in 2020-21 and were down to ₹{v:SUBSIDY@2024-10|num1} trillion by 2024-25. Taxes did well too, as the economy recovered and prices rose.",
+      "Some of the building boom is bookkeeping. The highways authority and the railways used to borrow a good deal on their own account, where it was harder to see. They were told to stop, and the money now comes from the budget. So the true rise is smaller than the chart makes it look, although it is still large."
+     ],
+     "chart": {
+      "title": "Handouts down, concrete up",
+      "from": "2012-04",
+      "to": "2025-03",
+      "series": [
+       {
+        "id": "SUBSIDY",
+        "name": "Subsidies, ₹ trillion a year",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "CAPEX",
+        "name": "Investment spending",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-10",
+        "label": "Pandemic year"
+       }
+      ],
+      "caption": "Green leaps over blue for one year, then falls back under it and stays there. It is unusual to be able to see a government change its mind on a chart.",
+      "link": [
+       "#in-fiscal?s=mix",
+       "India public finances: where it goes"
+      ]
+     }
+    },
+    {
+     "title": "What came of it",
+     "body": [
+      "The trains filled up. For six years before the pandemic Indian railways had carried between {min:RAIL@2014-10..2019-10|num0} and {max:RAIL@2014-10..2019-10|num0} million tonnes of freight a year. In 2024-25 they carried {v:RAIL@2024-10|num0}. Tolls on the national highways went from ₹{v:TOLL@2020-10|num0} billion in the pandemic year to ₹{v:TOLL@2024-10|num0} billion, partly because electronic tags made them harder to dodge.",
+      "The hope was that private firms would see the new roads and build factories next to them. That is harder to see. Investment by everybody went from {v:GFCFSH@2019-07|pct1} of GDP in the summer of 2019 to {v:GFCFSH@2024-07|pct1} in the summer of 2024, but the central government's own spending accounts for a good part of the rise."
+     ],
+     "quote": "It is easier to build a road than to make somebody want to go down it.",
+     "chart": {
+      "title": "Freight on the railways",
+      "from": "2014-04",
+      "to": "2025-03",
+      "series": [
+       {
+        "id": "RAIL",
+        "name": "Freight, million tonnes a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-10",
+        "label": "Pandemic year"
+       }
+      ],
+      "caption": "Slow growth for six years, and then a third more in five. Coal is a large part of it.",
+      "link": [
+       "#in-economy?s=travel",
+       "India economy: transport and travel"
+      ]
+     }
+    },
+    {
+     "title": "The catch",
+     "body": [
+      "The debt from 2020 did not go away. In 2025-26 interest took {v:INTREV@2025-10|pct0} of everything the central government collected, against {v:INTREV@2017-10|pct0} in 2017-18. More than a third of the money is spent before anyone has decided what to spend it on.",
+      "In 2025-26 the building slowed down. Investment was ₹{v:CAPEX@2025-10|num1} trillion, hardly more than the year before, and smaller as a share of GDP. A road also needs repairing every few years, and nobody has ever cut a ribbon on a pothole."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "A big road moves the factories",
+     "body": "Around 2000 India rebuilt nearly 6,000 kilometres of highway linking its four largest cities. The authors find that manufacturing grew faster close to it. It did not on a second route that was planned at the same time and then delayed, which suggests that the road was the reason.",
+     "cite": "Ghani, Goswami and Kerr (2016), *Highway to Success: The Impact of the Golden Quadrilateral Project for the Location and Performance of Indian Manufacturing*, Economic Journal."
+    },
+    {
+     "title": "A small road mostly helps people leave",
+     "body": "India also spent $40 billion on roads to villages. Four years after they were built, the main result was that people found work outside farming. Harvests, incomes and what families owned had hardly changed. A road is worth what is at the other end of it.",
+     "cite": "Asher and Novosad (2020), *Rural Roads and Local Economic Development*, American Economic Review."
+    },
+    {
+     "title": "The railways of the Raj did pay",
+     "body": "Records from colonial India show that when the railway reached a district, trade got cheaper, gaps between local prices shrank and real incomes rose. Lines that were approved and never built had no such effect.",
+     "cite": "Donaldson (2018), *Railroads of the Raj: Estimating the Impact of Transportation Infrastructure*, American Economic Review."
+    }
+   ],
+   "sources": "Spending, receipts, interest and the deficit: Controller General of Accounts, with years before 2017-18 and all subsidies from the Reserve Bank of India's Handbook; GDP and total investment: Ministry of Statistics and Programme Implementation; freight and tolls: the railway and road ministries, via data.gov.in. Investment spending is the central government's capital account, which includes loans to the states for the same purpose. Shares of GDP and of receipts are calculated. One trillion rupees is one lakh crore. A financial year runs from April to March."
+  },
+  {
+   "kind": "case",
+   "id": "fewer-babies-india",
+   "tab": "in-demographics",
+   "kicker": "India · Demographics",
+   "title": "India spent fifty years worrying about too many babies, and then there weren't",
+   "dek": "In the 1970s the Indian government was so frightened of its own population that it sterilised men by force. It was cruel, and it turned out to be unnecessary as well. By 2020 Indian women were having about two children each, which is not quite enough to replace their parents. They managed it by themselves.",
+   "from": "1990-01",
+   "to": "2025-12",
+   "stats": [
+    {
+     "value": "{v:TFR@1990-07|num1} to {v:TFR@2024-07|num1}",
+     "label": "children per woman, 1990 and 2024"
+    },
+    {
+     "value": "{v:TFR_BR@2023-07|num1} and {v:TFR_TN@2023-07|num1}",
+     "label": "the same in Bihar and in Tamil Nadu, 2023"
+    },
+    {
+     "value": "{max:BABIES@1990-07..2024-07|num0} to {v:BABIES@2024-07|num0} million",
+     "label": "babies born in a year, {maxd:BABIES@1990-07..2024-07|yr} and 2024"
+    },
+    {
+     "value": "{v:YOUNG@2025-07|pct0}",
+     "label": "of Indians are under 15, down from {v:YOUNG@1990-07|pct0} in 1990"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The fear",
+     "body": [
+      "When India became independent its women had about six children each. Medicine had stopped killing the children, and the population was going up by more than a third every fifteen years. Foreign experts wrote books that began with famine. The government agreed with them.",
+      "In 1975 Indira Gandhi suspended democracy, and the following year her government went after the birth rate. Officials were given quotas. Men were sterilised in return for a radio, a plot of land or not being arrested. About eight million people had the operation in one year, more than six million of them men. At the election of 1977 the voters ended the programme and her government together."
+     ]
+    },
+    {
+     "title": "The fall",
+     "body": [
+      "What did the work was slower and duller. Girls went to school. Children stopped dying, so parents no longer had to allow for losing some. Families moved to town, where a child is an expense and not a farmhand. Clinics offered an operation that women could choose, and very many did.",
+      "In 1990 the average was {v:TFR@1990-07|num1} children per woman. It was {v:TFR@2000-07|num1} in 2000, {v:TFR@2010-07|num1} in 2010 and {v:TFR@2020-07|num1} in 2020. The number that keeps a population level is about 2.1, and India went below it around then. Official targets had been dropped in the 1990s, and the line does not even flicker."
+     ],
+     "chart": {
+      "title": "Children per woman",
+      "from": "1990-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "TFR",
+        "name": "Children per woman, India",
+        "fmt": "num1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-07",
+        "label": "Below 2.1"
+       }
+      ],
+      "caption": "There is no year in which something happened. That is usually how the big things happen.",
+      "link": [
+       "#in-demographics?s=age",
+       "India: age and births"
+      ]
+     }
+    },
+    {
+     "title": "Two countries",
+     "body": [
+      "An average hides a lot in a country this size. Kerala, which taught its girls to read early, was already at {v:TFR_KL@2003-07|num1} in 2003. Tamil Nadu was at {v:TFR_TN@2003-07|num1}. In the same year Uttar Pradesh was at {v:TFR_UP@2003-07|num1} and Bihar at {v:TFR_BR@2003-07|num1}.",
+      "Twenty years later Bihar is at {v:TFR_BR@2023-07|num1} and Tamil Nadu at {v:TFR_TN@2023-07|num1}, lower than the European average. The poor north supplies the workers and the older south supplies the jobs. Seats in parliament are meant to be shared out by population, so the states that did what they were asked stand to lose influence to those that didn't. They have noticed."
+     ],
+     "chart": {
+      "title": "North and south",
+      "from": "2003-01",
+      "to": "2023-12",
+      "series": [
+       {
+        "id": "TFR_BR",
+        "name": "Bihar, children per woman",
+        "fmt": "num1",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "TFR_UP",
+        "name": "Uttar Pradesh",
+        "fmt": "num1",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "TFR_KL",
+        "name": "Kerala",
+        "fmt": "num1",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "TFR_TN",
+        "name": "Tamil Nadu",
+        "fmt": "num1",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [],
+      "caption": "The two upper lines come down much faster than the two lower ones, which had less far to go. The gap has narrowed a lot and is still more than one child.",
+      "link": [
+       "#in-demographics?s=age",
+       "India: age and births"
+      ]
+     }
+    },
+    {
+     "title": "Still growing",
+     "body": [
+      "The population is still going up. It was {v:POP@2025-07|num2} billion in 2025, more than China's. That sounds like a contradiction and it isn't. The large families of the 1990s have grown up and are having small families, and there are a great many of them.",
+      "But the number of births has been falling for more than twenty years. It was {max:BABIES@1990-07..2024-07|num1} million in {maxd:BABIES@1990-07..2024-07|yr} and {v:BABIES@2024-07|num1} million in 2024. The United Nations expects the total to reach about 1.7 billion around 2060 and then to shrink."
+     ],
+     "quote": "A population is like a supertanker. It keeps going for thirty years after you have switched off the engine.",
+     "chart": {
+      "title": "Fewer children, more grandparents",
+      "from": "1990-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "YOUNG",
+        "name": "Under 15, % of the population",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "OLD",
+        "name": "65 and over",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [],
+      "caption": "In 1990 there were almost ten children for every old person. Now there are about three.",
+      "link": [
+       "#in-demographics?s=population",
+       "India: population"
+      ]
+     }
+    },
+    {
+     "title": "The clock",
+     "body": [
+      "For about a generation a country in this position has a lot of workers with few children and few old people to support. East Asia used that time to get rich. It happens once.",
+      "India is in the middle of it now, with a problem that East Asia did not have. Most of its women do not work for pay. Life expectancy is up from {v:LIFE@1990-07|num0} to {v:LIFE@2024-07|num0}, so the bill for old age is on its way. It is a strange thing to say about a country of nearly one and a half billion, but it hasn't got long."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Soap operas did what officials could not",
+     "body": "Between 2001 and 2003 cable television reached villages at different times. The authors follow them. Where it arrived, women had fewer children, mostly by waiting longer between them, and were more likely to have a say at home. The women in the soaps lived in cities and had small families.",
+     "cite": "Jensen and Oster (2009), *The Power of TV: Cable Television and Women's Status in India*, Quarterly Journal of Economics."
+    },
+    {
+     "title": "Small families made the missing girls worse",
+     "body": "Many parents want at least one son. With five children that nearly always happens by itself, and with two it often doesn't. The author finds that smaller families account for about half of the rise in the ratio of boys to girls in India over thirty years.",
+     "cite": "Jayachandran (2017), *Fertility Decline and Missing Women*, American Economic Journal: Applied Economics."
+    },
+    {
+     "title": "The dividend is largely women's work",
+     "body": "Across many countries, when women have fewer children more of them take jobs, and that is a large part of why growth speeds up. It is not automatic. India's births have fallen a long way, and its women have been slower to enter paid work than this would suggest.",
+     "cite": "Bloom, Canning, Fink and Finlay (2009), *Fertility, Female Labor Force Participation, and the Demographic Dividend*, Journal of Economic Growth."
+    }
+   ],
+   "sources": "Children per woman, population, ages and life expectancy for India: United Nations World Population Prospects, via the World Bank; the last few years are estimates, because India has not completed a census since 2011. Births in a year are calculated from the birth rate and the population. State figures are from the government's Sample Registration System, via the Reserve Bank of India's Handbook, so they do not match the national line exactly. The figures for the sterilisation campaign of 1976-77 are from published histories."
+  },
+  {
+   "kind": "case",
+   "id": "russian-oil-2022",
+   "tab": "in-oilgas",
+   "kicker": "India · Oil and gas",
+   "title": "India had never cared for Russian oil until nobody else would buy it",
+   "dek": "In 2021 Russia supplied {v:RUSSHARE@2021-07|pct0} of India's crude oil. Two years later it supplied {v:RUSSHARE@2023-07|pct0}, more than any other country. Nothing had changed about the oil. It had been abandoned by its previous owners, and the price reflected that.",
+   "from": "2013-01",
+   "to": "2024-12",
+   "stats": [
+    {
+     "value": "{v:RUSOIL@2021-07|num0} to {v:RUSOIL@2024-07|num0} million tonnes",
+     "label": "crude oil that India bought from Russia, 2021 and 2024"
+    },
+    {
+     "value": "${v:RUSPRICE@2023-07|num0} against ${v:RESTPRICE@2023-07|num0}",
+     "label": "average price of a barrel from Russia and from everyone else, 2023 (calculated)"
+    },
+    {
+     "value": "${v:RUSSAVED@2023-07|num0} billion",
+     "label": "what the difference was worth to India that year (calculated)"
+    },
+    {
+     "value": "{pch:EUFUEL@2021-07..2023-07|spct0}",
+     "label": "fuel that India sold to the EU and Britain, 2021 to 2023"
+    }
+   ],
+   "sections": [
+    {
+     "title": "An awkward customer",
+     "body": [
+      "India buys nearly nine-tenths of its crude oil from abroad. For decades it bought from the Gulf, which is a few days away by sea. Russian oil came from the Baltic, went the long way round and cost no less when it arrived. In 2021 India took {v:RUSOIL@2021-07|num0} million tonnes of it, out of more than two hundred.",
+      "In February 2022 Russia invaded Ukraine. The European countries that had been buying its oil for half a century began to stop. A tanker of oil that has lost its customer is worth a good deal less than one that hasn't. It still has to go somewhere."
+     ]
+    },
+    {
+     "title": "The new best friend",
+     "body": [
+      "It went to India and China. India bought {v:RUSOIL@2022-07|num0} million tonnes from Russia in 2022, {v:RUSOIL@2023-07|num0} in 2023 and {v:RUSOIL@2024-07|num0} in 2024. Iraq had been the largest seller for years and was left some way behind.",
+      "Everybody else lost a little. The United States lost most, going from {v:USAOIL@2021-07|num0} million tonnes to {v:USAOIL@2024-07|num0}. India was asked about its conscience in several capitals. In Washington in April 2022 its foreign minister, S. Jaishankar, said he suspected that what India bought in a month was less than what Europe bought in an afternoon. At the time it was a fair point."
+     ],
+     "chart": {
+      "title": "Who sells India its oil",
+      "from": "2013-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "RUSOIL",
+        "name": "Russia, million tonnes a year",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "IRQOIL",
+        "name": "Iraq",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "SAUOIL",
+        "name": "Saudi Arabia",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "USAOIL",
+        "name": "United States",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-01",
+        "label": "2022"
+       }
+      ],
+      "caption": "Three lines move slowly for ten years. The fourth goes from the floor to the ceiling in two.",
+      "link": [
+       "#in-oilgas?s=trade",
+       "India oil and gas: imports and exports"
+      ]
+     }
+    },
+    {
+     "title": "The discount",
+     "body": [
+      "Customs records give the weight and the value of each country's oil, so the average price can be worked out. In 2023 a barrel from Russia cost India ${v:RUSPRICE@2023-07|num0} and a barrel from anywhere else ${v:RESTPRICE@2023-07|num0}. On that year's purchases the gap comes to ${v:RUSSAVED@2023-07|num0} billion.",
+      "In December 2022 the G7 countries had added a twist. Their ships and insurers could carry Russian oil only if it was sold for $60 a barrel or less. The idea was to keep the oil flowing and the money down. Russia replied by collecting several hundred elderly tankers that were insured by nobody in particular. By 2024 the gap that India paid had shrunk to about ${v:RESTPRICE@2024-07|num0} against ${v:RUSPRICE@2024-07|num0}."
+     ],
+     "chart": {
+      "title": "The price of being unpopular",
+      "from": "2016-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "RESTPRICE",
+        "name": "From everyone else, $ a barrel",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "RUSPRICE",
+        "name": "From Russia",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2023-01",
+        "label": "2023"
+       }
+      ],
+      "caption": "Red begins in 2022, because before that India bought too little for a price to mean much. The gap is widest in 2023 and almost closed a year later.",
+      "link": [
+       "#in-oilgas?s=trade",
+       "India oil and gas: imports and exports"
+      ]
+     }
+    },
+    {
+     "title": "And back to Europe",
+     "body": [
+      "What happened next is the best part. India has more refineries than it needs. It turns crude into diesel and jet fuel and sells what it doesn't use. Europe had stopped buying Russian diesel as well, and was short.",
+      "So India's sales of fuel to the EU and Britain went from {v:EUFUEL@2021-07|num0} million tonnes in 2021 to {v:EUFUEL@2023-07|num0} in 2023. Once oil has been through a refinery nobody can say where it was born, and under the rules of the time it counted as Indian. Europe got its diesel, Russia sold its crude, and the refineries at Jamnagar were paid for introducing them."
+     ],
+     "quote": "The oil went a good deal further than before and ended up in much the same cars.",
+     "chart": {
+      "title": "Indian fuel for European cars",
+      "from": "2013-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "EUFUEL",
+        "name": "Fuel sold to the EU and Britain, million tonnes a year",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-01",
+        "label": "2022"
+       }
+      ],
+      "caption": "It more than doubles in two years. Before 2022 it had wandered between four and ten.",
+      "link": [
+       "#in-oilgas?s=trade",
+       "India oil and gas: imports and exports"
+      ]
+     }
+    },
+    {
+     "title": "Washington notices",
+     "body": [
+      "It could not go on without somebody noticing. In the summer of 2025 the European Union put a refinery part-owned by Russia's Rosneft, at Vadinar in Gujarat, under sanctions. In August the United States added 25% to its tariffs on Indian goods as a punishment for the oil. In October it blacklisted Russia's two largest oil companies. The extra tariff came off in February 2026, in return for a promise that India would stop buying. The yearly figures by country used here end in 2024, so they can't yet show whether it did.",
+      "The larger lesson was visible by then. A boycott by some of the customers doesn't take oil off the market. It changes the route and the price. Russia earned less on each barrel, India paid less, and a great many old ships had one last profitable voyage."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "It was the embargo that hurt",
+     "body": "The authors work from Russia's own customs records, shipment by shipment. They find that the market for its crude broke into pieces, and that Europe's embargo did a good deal to push the price down. The discount cost Russia a large part of what it would have earned in 2022.",
+     "cite": "Babina, Hilgenstock, Itskhoki, Mironov and Ribakova (2023), *Assessing the Impact of International Sanctions on Russian Oil Exports*, CEPR Discussion Paper 17957."
+    },
+    {
+     "title": "A price cap is a strange tool for a strange job",
+     "body": "Economists normally dislike price caps. Three of them explain why this one was tried: the aim was to cut Russia's income without cutting the world's supply. They go through the objections and compare them with what happened in the first six months.",
+     "cite": "Johnson, Rachel and Wolfram (2023), *Design and Implementation of the Price Cap on Russian Oil Exports*, Journal of Comparative Economics."
+    },
+    {
+     "title": "The old tankers changed the sums",
+     "body": "The more ships Russia could find outside Western control, the less the cap mattered. The authors model the race between the two. Sanctions did cut Russia's profits, but tightening the cap does less than one would think, and going after the ships may do more.",
+     "cite": "Cardoso, Salant and Daubanes (2025), *The Dynamics of Evasion: The Price Cap on Russian Oil Exports and the Amassing of the Shadow Fleet*, MIT CEEPR Working Paper 2025-05."
+    }
+   ],
+   "sources": "Trade by country: CEPII's BACI database, built from the United Nations' customs records, by calendar year. Prices are calculated as value over weight at 7.33 barrels a tonne. They leave out shipping and insurance, and oil comes in better and worse grades, so the gap is a guide and not an exact discount. Sanctions, tariffs and the price cap are from official announcements and press reports."
+  },
+  {
+   "kind": "case",
+   "id": "kerala-wage",
+   "tab": "in-states",
+   "kicker": "India · States",
+   "title": "The same day's work pays more than twice as much in Kerala as in Bihar",
+   "dek": "In 2024-25 a man labouring on a building site in a Kerala village earned ₹{v:WAGE_KL@2024-10|num0} a day. In a village in Bihar he earned ₹{v:WAGE_BR@2024-10|num0}. It is one country with one currency and a railway. The puzzle is why everybody isn't on the train.",
+   "from": "2011-04",
+   "to": "2024-12",
+   "stats": [
+    {
+     "value": "₹{v:WAGE_KL@2024-10|num0} against ₹{v:WAGE_BR@2024-10|num0}",
+     "label": "a day's pay for a building worker in a village, Kerala and Bihar, 2024-25"
+    },
+    {
+     "value": "{v:INCGAP@2011-10|num1} to {v:INCGAP@2024-10|num1} times",
+     "label": "output per person in Karnataka over Bihar, 2011-12 and 2024-25 (calculated)"
+    },
+    {
+     "value": "{v:POP_BR@2024-10|num0} million",
+     "label": "people in Bihar"
+    },
+    {
+     "value": "{v:POP_KL@2024-10|num0} million",
+     "label": "people in Kerala"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Two villages",
+     "body": [
+      "The Reserve Bank publishes what a labourer is paid for a day's work in the villages of each large state. The job hardly varies. It is carrying bricks. The pay does. In 2024-25 it was ₹{v:WAGE_KL@2024-10|num0} in Kerala, ₹{v:WAGE_TN@2024-10|num0} in Tamil Nadu, ₹{v:WAGE_BR@2024-10|num0} in Bihar and ₹{v:WAGE_MP@2024-10|num0} in Madhya Pradesh. Farm work shows the same pattern a little lower down.",
+      "Living in Kerala costs more, so the true gap is smaller than it looks. It is still large enough to be worth a long train ride."
+     ],
+     "chart": {
+      "title": "A day on a building site",
+      "from": "2014-04",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "WAGE_KL",
+        "name": "Kerala, ₹ a day",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "WAGE_TN",
+        "name": "Tamil Nadu",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "WAGE_IN",
+        "name": "India",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "WAGE_BR",
+        "name": "Bihar",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       }
+      ],
+      "notes": [],
+      "caption": "Kerala is in a class of its own. Bihar follows the national average at a respectful distance.",
+      "link": [
+       "#in-states",
+       "India: states"
+      ]
+     }
+    },
+    {
+     "title": "The gap that grew",
+     "body": [
+      "Textbooks say that this shouldn't last. Workers go where the pay is, employers go where the workers are cheap, and the two ends meet somewhere in the middle. It happened between the American states and between the regions of Europe, though slowly.",
+      "In India it has gone the other way. In 2011-12 Karnataka produced ₹{v:INC_KA@2011-10|num0},000 a head and Bihar ₹{v:INC_BR@2011-10|num0},000. Thirteen years on, in the same prices, it was ₹{v:INC_KA@2024-10|num0},000 and ₹{v:INC_BR@2024-10|num0},000. Bihar had grown by {pch:INC_BR@2011-10..2024-10|pct0}, which many countries would be glad of. Karnataka, which has Bengaluru, had grown by {pch:INC_KA@2011-10..2024-10|pct0}."
+     ],
+     "chart": {
+      "title": "Output per person, state by state",
+      "from": "2011-04",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "INC_KA",
+        "name": "Karnataka, ₹ thousand in 2011-12 prices",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "INC_TN",
+        "name": "Tamil Nadu",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "INC_KL",
+        "name": "Kerala",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "INC_BR",
+        "name": "Bihar",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-04",
+        "label": "Lockdown"
+       }
+      ],
+      "caption": "The southern states started well ahead and pulled further away.",
+      "link": [
+       "#in-states",
+       "India: states"
+      ]
+     }
+    },
+    {
+     "title": "The people who do go",
+     "body": [
+      "Plenty of people move. The government's Economic Survey once counted railway tickets and put the number who cross a state border for work at close to nine million a year, which was more than anybody had supposed. Some researchers thought it was too many. A study backed by Kerala's planning board counted about 3.1 million workers from other states there, or a quarter of its workforce.",
+      "You can perhaps see them in the wages. Between 2014-15 and 2024-25 the building worker's pay went up by {pch:WAGE_BR@2014-10..2024-10|pct0} in Bihar and {pch:WAGE_KL@2014-10..2024-10|pct0} in Kerala. The second figure is less than prices rose. The gap was once well over three to one. The textbook is not entirely wrong. It is only in no hurry."
+     ]
+    },
+    {
+     "title": "The people who don't",
+     "body": [
+      "Most men who could go don't, or go for a season and come home. Pay is only part of what a village provides. If the roof falls in or a child is ill, the money comes from relatives and people of the same caste, who will want the favour returned one day. It is an insurance company without an office. It is also hard to claim on from a thousand miles away.",
+      "The state doesn't travel well either. Subsidised grain, places at state colleges and state jobs have mostly been for people who belong to that state. The ration card was fixed in 2022, when the last state joined a scheme that lets it be used anywhere in the country. The rest still stops at the border."
+     ],
+     "quote": "A man in Bihar doesn't compare ₹{v:WAGE_BR@2024-10|num0} with ₹{v:WAGE_KL@2024-10|num0}. He compares a poor wage among people who know him with a better one among people who don't."
+    },
+    {
+     "title": "Whose problem it is",
+     "body": [
+      "Kerala needs the workers, because its own young people have few children and many jobs in the Gulf. Bihar has {v:POP_BR@2024-10|num0} million people and not enough for them to do. On paper the two were made for each other. In practice one speaks Malayalam and the other speaks Hindi, and it takes about two days to get from one to the other.",
+      "The alternative is for the work to go to Bihar. That has been the plan for some time."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Insurance you can't take with you",
+     "body": "The authors ask why so few men leave Indian villages when city wages are so much higher. Their answer is the caste network that lends and gives in bad times. A family that sends a man away risks losing its place in it. Better insurance from elsewhere would let more people go.",
+     "cite": "Munshi and Rosenzweig (2016), *Networks and Misallocation: Insurance, Migration, and the Rural-Urban Wage Gap*, American Economic Review."
+    },
+    {
+     "title": "An invisible border",
+     "body": "Take two neighbouring districts. If they are in the same state, at least half as many people again move between them as when a state border runs down the middle, even where the language is the same. Benefits that stop at the border are the likeliest reason.",
+     "cite": "Kone, Liu, Mattoo, Özden and Sharma (2018), *Internal Borders and Migration in India*, Journal of Economic Geography."
+    },
+    {
+     "title": "Thirty-five per cent less, and home for supper",
+     "body": "Villagers who used to leave for the season were offered public work near home that paid 35% less than they could earn away. Many took it. The authors conclude that the main cost of going isn't the fare. It is the rough living and being away.",
+     "cite": "Imbert and Papp (2020), *Costs and Benefits of Rural-Urban Migration: Evidence from India*, Journal of Development Economics."
+    }
+   ],
+   "sources": "Wages, population and output per person: Reserve Bank of India, Handbook of Statistics on Indian States. Years run from April to March and each is drawn at its middle. Wages are averages for men in villages and are not adjusted for the cost of living. Output per person is net state domestic product in 2011-12 prices. The number of people crossing state borders is from the Economic Survey of 2016-17, and the number in Kerala from a study sponsored by its State Planning Board, as reported in the press."
+  },
+  {
+   "kind": "case",
+   "id": "savers-paid-2020",
+   "tab": "in-rates",
+   "kicker": "India · Rates and credit",
+   "title": "For three years Indians who lent money had to pay for the privilege",
+   "dek": "From November 2019 to October 2022 the three-month interest rate in India was below inflation in every single month. In October 2020 it was {v:RATE3M@2020-10|pct1} while prices were rising by {v:CPIY@2020-10|pct1}. It was hard on savers. The government, which was borrowing more than it ever had, bore it well.",
+   "from": "2014-01",
+   "to": "2026-11",
+   "stats": [
+    {
+     "value": "{v:REAL3M@2020-10|spct1}",
+     "label": "three-month interest rate after inflation, October 2020 (calculated)"
+    },
+    {
+     "value": "36 months",
+     "label": "in a row in which it was below zero"
+    },
+    {
+     "value": "{v:DEFICIT@2020-10|pct1}",
+     "label": "central government deficit in 2020-21, share of GDP"
+    },
+    {
+     "value": "{v:Y10M@2020-07|pct1}",
+     "label": "what the government paid to borrow for ten years, July 2020"
+    }
+   ],
+   "sections": [
+    {
+     "title": "How it is supposed to work",
+     "body": [
+      "Lend somebody a hundred rupees for a year and you expect to get back enough to buy what a hundred would have bought, and a little more for your trouble. The little more is the real interest rate. For most of the five years before the pandemic India paid a generous one. In June 2017 the three-month rate was {v:RATE3M@2017-06|pct1} and inflation {v:CPIY@2017-06|pct1}.",
+      "In 2019 the price of onions went up, followed by that of everything else one eats, and inflation passed 7% in December. The Reserve Bank had been cutting rates because the economy was slowing. It was an awkward moment for a pandemic."
+     ]
+    },
+    {
+     "title": "The largest loan in Indian history",
+     "body": [
+      "When it came the Reserve Bank cut again, and by May 2020 its rate was {v:REPO@2020-05-22|pct0}. The central government's deficit doubled to {v:DEFICIT@2020-10|pct1} of GDP. Normally, when somebody wants to borrow twice as much while prices are rising, lenders ask for more. The government found that it could borrow more cheaply than before. The average rate on the bonds it sold in 2020-21 was 5.79%, the lowest for seventeen years.",
+      "There were several reasons. Banks were full of deposits, since nobody could go out and spend, and few firms wanted a loan. By law banks have to keep 18% of their deposits in government bonds and suchlike, and they keep more. And the Reserve Bank was in the market itself."
+     ],
+     "chart": {
+      "title": "What lenders got, and what prices did",
+      "from": "2014-01",
+      "to": "2026-11",
+      "series": [
+       {
+        "id": "RATE3M",
+        "name": "Three-month interest rate",
+        "fmt": "pct1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "CPIY",
+        "name": "Consumer prices, change over a year",
+        "fmt": "pct1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-03",
+        "label": "Lockdown"
+       }
+      ],
+      "caption": "Blue ought to be on top. From late 2019 to late 2022 it isn't.",
+      "link": [
+       "#in-rates?s=history",
+       "India: policy, spreads and credit"
+      ]
+     }
+    },
+    {
+     "title": "A public good",
+     "body": [
+      "In October 2020 the Reserve Bank described the orderly evolution of the yield curve as a public good, for which it and the market had a shared responsibility. The market understood this to mean that the ten-year rate ought to stay near 6%. In April 2021 the bank went further. It announced in advance how many bonds it would buy, beginning with ₹1 trillion in three months.",
+      "It did not call this keeping rates down for the government, and it had a respectable case. The economy had shrunk, and high rates would have made it worse. But the effect was the same. The ten-year rate stayed between {min:Y10M@2020-06..2021-12|pct1} and {max:Y10M@2020-06..2021-12|pct1} until the end of 2021, whatever prices did."
+     ]
+    },
+    {
+     "title": "Who paid",
+     "body": [
+      "In March 2021 fixed deposits in Indian banks paid {v:DEPRATE@2021-03-31|pct1} on average. Over the next twelve months prices rose by {v:CPIY@2022-03|pct1}. Anybody who left ₹100,000 in the bank for the year could buy less at the end of it than at the beginning, and might owe tax on the interest as well.",
+      "Deposits are where the careful keep their money, and the old. Nobody sent them a bill. Parliament did not vote on it. That is the beauty of the arrangement as a way of raising money, and also what is wrong with it."
+     ],
+     "quote": "A tax that nobody votes for and nobody notices is the finance minister's idea of heaven.",
+     "chart": {
+      "title": "The three-month rate after inflation",
+      "from": "2014-01",
+      "to": "2026-11",
+      "series": [
+       {
+        "id": "REAL3M",
+        "name": "Three-month rate less inflation",
+        "fmt": "pct1",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-03",
+        "label": "Lockdown"
+       },
+       {
+        "at": "2022-05",
+        "label": "First rise"
+       }
+      ],
+      "caption": "Below zero, the lender is paying the borrower. It stayed there for three years, went a long way back up, and has just slipped under again.",
+      "link": [
+       "#in-rates?s=history",
+       "India: policy, spreads and credit"
+      ]
+     }
+    },
+    {
+     "title": "The end of it",
+     "body": [
+      "In 2022 oil and wheat jumped after Russia invaded Ukraine, and in April inflation reached {v:CPIY@2022-04|pct1}. On 4 May, a month before its next meeting was due, the Reserve Bank raised its rate. By February 2023 it had gone from 4% to {v:REPO@2023-02-08|pct1}. In between it had missed its inflation target for so long that the law obliged it to write to the government and explain. The letter was not published.",
+      "Savers got their own back in the end. In October 2025 inflation was {v:CPIY@2025-10|pct1}, and the three-month rate was {v:REAL3M@2025-10|num1} points above it. By November 2026 prices were rising by {v:CPIY@2026-11|pct1} again and the three-month rate was {v:RATE3M@2026-11|pct1}. Lenders are paying for the privilege once more."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "It has been done before",
+     "body": "After the Second World War the rich countries owed even more than they do now. The authors show that they got rid of much of it by keeping interest rates below inflation, about half the time between 1945 and 1980. In twelve countries that saved governments between 1% and 5% of GDP a year.",
+     "cite": "Reinhart and Sbrancia (2015), *The Liquidation of Government Debt*, Economic Policy."
+    },
+    {
+     "title": "In an emergency only",
+     "body": "When does it make sense for a government to force banks to hold its bonds? In this model never, if it can be trusted to pay its debts, because the banks then lend less to business. If it can't be, there is a case for it when the need to borrow is unusually large, as in a war. It should then be wound down.",
+     "cite": "Chari, Dovis and Kehoe (2020), *On the Optimality of Financial Repression*, Journal of Political Economy."
+    },
+    {
+     "title": "Why there is so much gold in the cupboard",
+     "body": "Indian families keep most of their wealth in land, buildings and gold, and not much in financial assets. They hold far more gold than Chinese families do. Differences in age, wealth and income don't account for it. Three years like these can't have helped.",
+     "cite": "Badarinza, Balasubramaniam and Ramadorai (2017), *The Indian Household Finance Landscape*, India Policy Forum."
+    }
+   ],
+   "sources": "Interest rates: OECD monthly averages. The repo rate and the average rate on deposits: Reserve Bank of India. Consumer prices: Ministry of Statistics and Programme Implementation. Deficit: Controller General of Accounts and budget papers. Rates after inflation are calculated here by taking away the inflation of the past year; savers care about the inflation to come, which nobody knew. The bank's words of October 2020 are from its own policy documents. The average cost of government borrowing in 2020-21 is from the Reserve Bank's annual report."
+  },
+  {
+   "kind": "case",
+   "id": "neighbours-bought",
+   "tab": "in-markets",
+   "kicker": "India · Market overview",
+   "title": "The foreigners sold and the neighbours bought",
+   "dek": "Between January and 23 March 2020 the Nifty 50 lost {pch:NIFTY50_D@2020-01-14..2020-03-23|pct0a} of its value. Indian share prices had always been set by what people in New York and Singapore felt about them. This time a large number of Indians opened an account instead. In 2025 foreigners sold more Indian shares than in any year before, and it made remarkably little difference.",
+   "from": "2017-01",
+   "to": "2026-11",
+   "stats": [
+    {
+     "value": "{v:NIFTY50_D@2020-01-14|num0} to {v:NIFTY50_D@2020-03-23|num0}",
+     "label": "Nifty 50, 14 January and 23 March 2020"
+    },
+    {
+     "value": "₹{v:AUM@2020-03-31|num0} to ₹{v:AUM@2026-03-31|num0} trillion",
+     "label": "managed by Indian mutual funds, March 2020 and March 2026"
+    },
+    {
+     "value": "₹{v:PUTFUNDS@2025-10|num1} trillion",
+     "label": "that households put into funds in 2025-26"
+    },
+    {
+     "value": "₹{v:PUTEQUITY@2025-10|num1a} trillion",
+     "label": "of shares held directly that they sold in the same year"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Ten weeks",
+     "body": [
+      "On 14 January 2020 the Nifty closed at {v:NIFTY50_D@2020-01-14|num0}. On 23 March, as the country was about to be told to stay at home, it closed at {v:NIFTY50_D@2020-03-23|num0}. The India VIX, which measures what people pay for insurance against the next month's moves, had gone from {v:VIX_D@2020-01-14|num0} to {max:VIX_D@2020-03-01..2020-03-31|num0}.",
+      "Then it turned round. The economy went on getting worse for months and shares went on getting dearer. By 9 November the Nifty was above its January level. Those who had waited for the situation to become clearer had missed it."
+     ],
+     "chart": {
+      "title": "The year of the crash",
+      "from": "2020-01",
+      "to": "2020-12",
+      "series": [
+       {
+        "id": "NIFTY50_D",
+        "name": "Nifty 50, day by day",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "VIX_D",
+        "name": "India VIX, the cost of insurance",
+        "fmt": "num0",
+        "color": "var(--color-cool)",
+        "right": true
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-03-25",
+        "label": "Lockdown"
+       }
+      ],
+      "caption": "The cost of insurance went up sixfold as prices fell. By December shares were at a record, and the insurance still cost more than it had in January.",
+      "link": [
+       "#in-markets",
+       "India: market overview"
+      ]
+     }
+    },
+    {
+     "title": "Something to do at home",
+     "body": [
+      "With the cricket cancelled and bank deposits paying less than inflation, millions of people looked at their phones. Opening an account to trade shares had once needed a form, a photograph and a patient nature. It now took a few minutes. There were 41 million such accounts in March 2020 and about 244 million in October 2026. Many people have two or three and most are asleep, but it is a great many all the same.",
+      "The larger change was duller. People began to have a fixed sum taken from their bank account each month and put into a mutual fund. In March 2020 the funds managed ₹{v:AUM@2020-03-31|num0} trillion. Six years later it was ₹{v:AUM@2026-03-31|num0} trillion."
+     ],
+     "chart": {
+      "title": "Money managed by mutual funds",
+      "from": "2010-01",
+      "to": "2026-04",
+      "series": [
+       {
+        "id": "AUM",
+        "name": "₹ trillion, end of March",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-03",
+        "label": "Lockdown"
+       }
+      ],
+      "caption": "It took ten years to add the first 16 trillion and six to add the next 51. Some of it is companies' cash and some of it is the rise in shares.",
+      "link": [
+       "#in-banking?s=funds",
+       "India banking: mutual funds"
+      ]
+     }
+    },
+    {
+     "title": "Learning the hard way",
+     "body": [
+      "Not everybody went for the monthly sum. Some discovered options, which are cheap to buy and usually worth nothing by the end of the week. The regulator went through the accounts. In the three years to March 2024 93% of the individuals who had traded them lost money, ₹1.8 trillion between them. The following year they lost another ₹1.1 trillion. The gains had gone to large firms with fast computers.",
+      "It may have taught people something. In 2025-26 households sold ₹{v:PUTEQUITY@2025-10|num1a} trillion more of shares held directly than they bought, and put ₹{v:PUTFUNDS@2025-10|num1} trillion into funds."
+     ],
+     "chart": {
+      "title": "What households own",
+      "from": "2022-06",
+      "to": "2026-04",
+      "series": [
+       {
+        "id": "HHEQUITY",
+        "name": "Shares held directly, ₹ trillion",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "HHFUNDS",
+        "name": "Mutual funds",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [],
+      "caption": "The funds have more than doubled in under four years. The shares have gone up and down with the market.",
+      "link": [
+       "#in-banking?s=households",
+       "India banking: household wealth"
+      ]
+     }
+    },
+    {
+     "title": "The test",
+     "body": [
+      "The old rule was that when foreigners left, prices fell. In 2025 they left. They sold about ₹1.6 trillion more than they bought, the most on record, over dear prices, a weak rupee and American tariffs. By the middle of 2026 they owned about 15% of the companies on the National Stock Exchange, the least for seventeen years.",
+      "The Nifty averaged {v:NIFTY50@2024-12|num0} in December 2024 and {v:NIFTY50@2025-12|num0} in December 2025. The funds had bought what the foreigners sold, because the monthly money kept coming in and had to go somewhere."
+     ],
+     "quote": "Foreigners used to leave and take the price with them. Now they only take the money."
+    },
+    {
+     "title": "What hasn't been tested",
+     "body": [
+      "It would be nice to stop there. But the new owners have never been through a long bad market. The crash that brought them in was over in weeks. Since September 2024 the Nifty has gone from {v:NIFTY50@2024-09|num0} to {v:NIFTY50@2026-11|num0}, which after more than two years is less than nothing once inflation is counted. So far they have kept paying in.",
+      "A monthly payment is a habit, and habits are strong until they aren't. American savers kept theirs up through the 1990s and learned something about it in 2002."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Trading is bad for you",
+     "body": "The authors followed the accounts of more than 60,000 American households in the 1990s. Those who traded most earned least. It was not that they picked worse shares. They paid to swap one lot for another, and did it because they thought too well of themselves.",
+     "cite": "Barber and Odean (2000), *Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors*, Journal of Finance."
+    },
+    {
+     "title": "Luck feels like talent",
+     "body": "New shares in India are often handed out by lottery. The authors compared winners with losers, 1.5 million of them. Those who won shares that went up began to trade more in everything else. They had learned that they were good at it, from a draw.",
+     "cite": "Anagol, Balasubramaniam and Ramadorai (2021), *Learning from Noise: Evidence from India's IPO Lotteries*, Journal of Financial Economics."
+    },
+    {
+     "title": "The small do worse than the large",
+     "body": "From Indian records for 2002 to 2011 the authors ask why wealth in shares became more unequal. Most of the answer, 84% of it, is that some people earned better returns than others. Small investors held too few shares, so one bad one did more harm. A fund is the cure for that.",
+     "cite": "Campbell, Ramadorai and Ranish (2019), *Do the Rich Get Richer in the Stock Market? Evidence from India*, American Economic Review: Insights."
+    }
+   ],
+   "sources": "Share prices and the India VIX: National Stock Exchange of India, via Yahoo Finance, before dividends. Money managed by funds and what households own and buy: Reserve Bank of India; the household figures begin in June 2022. The number of accounts and the losses on options are from the Securities and Exchange Board of India, foreign ownership from the National Stock Exchange, and foreign sales in 2025 from depository figures, all as reported in the press."
+  },
+  {
+   "kind": "case",
+   "id": "gold-to-london-1991",
+   "tab": "in-external",
+   "kicker": "India · Balance of payments and trade",
+   "title": "In 1991 India put its gold on an aeroplane and sent it to the pawnshop",
+   "dek": "In June 1991 the Reserve Bank of India held {v:FXCUR@1991-06|usd1} billion of foreign money. It was enough to pay for {v:WEEKS@1991-06|num1} weeks of imports. India had never missed a payment to anybody and did not mean to start. So it sent 47 tonnes of gold to London and borrowed against it.",
+   "from": "1990-03",
+   "to": "1996-12",
+   "stats": [
+    {
+     "value": "{v:FXCUR@1991-06|usd1} billion",
+     "label": "foreign money held by the Reserve Bank, June 1991"
+    },
+    {
+     "value": "{v:WEEKS@1991-06|num1} weeks",
+     "label": "of imports that it would have paid for (calculated)"
+    },
+    {
+     "value": "{pch:GM@1990-11..1991-07|spct0}",
+     "label": "goods imports, November 1990 to July 1991"
+    },
+    {
+     "value": "{v:FXCUR@1994-12|usd0} billion",
+     "label": "foreign money held by December 1994"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Living beyond its means",
+     "body": [
+      "India spent the 1980s growing faster than it was used to and borrowing to do it. The government ran large deficits. When cheap loans from other governments no longer covered the bill, it turned to commercial banks and to Indians abroad, who were offered good interest on dollar deposits. Both kinds of lender can change their minds.",
+      "In August 1990 Iraq invaded Kuwait. The price of oil doubled. Well over 100,000 Indians who worked in Kuwait and Iraq came home, and stopped sending money back because they were in the room. In the first quarter of 1991 the country paid the rest of the world {v:BOPCAN@1991-01|usd1a} billion more than it earned from it."
+     ]
+    },
+    {
+     "title": "Counting the days",
+     "body": [
+      "At the same time India had three prime ministers in nineteen months. Foreign banks stopped renewing their loans and the depositors began to leave. The Reserve Bank's foreign money went from {v:FXCUR@1990-08|usd1} billion in August 1990 to {v:FXCUR@1990-12|usd1} billion at the end of the year. A loan from the International Monetary Fund in January bought a few months.",
+      "The usual remedy was applied, which was to stop buying things. Importers had to put up cash in advance, and then a good deal more cash. Goods imports fell from {v:GM@1990-11|usd1} billion in November to {v:GM@1991-07|usd1} billion in July. Factories that needed foreign parts did without, and so did without customers."
+     ],
+     "chart": {
+      "title": "What was in the drawer",
+      "from": "1990-03",
+      "to": "1993-12",
+      "series": [
+       {
+        "id": "FXCUR",
+        "name": "Foreign money, $ billion",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "FXGOLD",
+        "name": "Gold",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "1990-08",
+        "label": "Kuwait"
+       },
+       {
+        "at": "1991-07",
+        "label": "Gold flown out"
+       }
+      ],
+      "caption": "The jump in gold in October 1990 is not a discovery. It had been in the books at an old official price and was marked up to what it would fetch.",
+      "link": [
+       "#in-external",
+       "India: balance of payments"
+      ]
+     }
+    },
+    {
+     "title": "The gold",
+     "body": [
+      "That left the gold. In May 1991 the government sold 20 tonnes, most of it taken from smugglers, to a Swiss bank, with the right to buy it back. It wasn't enough. In July the Reserve Bank flew 47 tonnes of its own to London, and the Bank of England and the Bank of Japan lent $405 million against it.",
+      "It was meant to be a secret and a newspaper had it within days. In most countries this would have been a technical matter. In India gold is what a family sells last, after the land and the cattle, and everybody knew what it meant."
+     ],
+     "quote": "A country can run out of money for years. It runs out of other people's money on a particular afternoon."
+    },
+    {
+     "title": "Five weeks",
+     "body": [
+      "A new government took office on 21 June. The finance minister was an economist called Manmohan Singh, who had not been expecting the call. On 1 July the rupee was devalued by 9% and on 3 July by another 11%. The Reserve Bank's code name for it was Hop, Skip and Jump. The prime minister asked for the second step to be stopped. He was told that they had already jumped.",
+      "On 24 July most of the system under which a business needed a licence to make anything, or to make more of it, was abolished. The budget came on the same day. It cut the highest import duty from over 300% to 150%, which gives an idea of where things had been."
+     ],
+     "chart": {
+      "title": "Weeks of imports in hand",
+      "from": "1990-12",
+      "to": "1996-12",
+      "series": [
+       {
+        "id": "WEEKS",
+        "name": "Foreign money, in weeks of goods imports",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "1991-07",
+        "label": "Devaluation"
+       }
+      ],
+      "caption": "Three months' worth, or thirteen weeks, is the usual rule of thumb. India went from less than three weeks to more than that in under a year.",
+      "link": [
+       "#in-external",
+       "India: balance of payments"
+      ]
+     }
+    },
+    {
+     "title": "What it bought",
+     "body": [
+      "The year was a poor one. The economy grew by {v:GROWTHY@1991-10|pct1} in 1991-92. The next year it grew by {v:GROWTHY@1992-10|pct1}, and by 1995-96 {v:GROWTHY@1995-10|pct1}. By December 1994 the Reserve Bank had {v:FXCUR@1994-12|usd0} billion of foreign money. The loan against the gold had been paid off before the end of 1991.",
+      "The habit stayed. In May 2026 India's reserves were {v:FXRES@2026-05|usd0} billion, gold included, and the Reserve Bank has been bringing its gold home from abroad, 60 tonnes of it in the six months to September. Nobody has said that they expect to need it. Nobody said so in 1990 either."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "It was not just bad luck",
+     "body": "Two economists at the IMF asked what had caused the crisis. The rupee had been held too high, they found, and that mattered. So did the size of the deficit with the rest of the world, and the nerves of investors. Kuwait was the push. The country had been standing near the edge for some time.",
+     "cite": "Cerra and Saxena (2002), *What Caused the 1991 Currency Crisis in India?*, IMF Staff Papers."
+    },
+    {
+     "title": "Competition woke up the firms",
+     "body": "When the duties came down, Indian companies became more productive. Some of that was foreign competition. More of it seems to have been that they could at last buy decent parts and machines from abroad.",
+     "cite": "Topalova and Khandelwal (2011), *Trade Liberalization and Firm Productivity: The Case of India*, Review of Economics and Statistics."
+    },
+    {
+     "title": "But not everybody was at the party",
+     "body": "Poverty fell all over India in the 1990s. It fell more slowly in rural districts whose main trades had lost their protection. The author found that people did not move to where things were going better, least of all in states where the labour laws were stiff.",
+     "cite": "Topalova (2010), *Factor Immobility and Regional Impacts of Trade Liberalization: Evidence on Poverty from India*, American Economic Journal: Applied Economics."
+    }
+   ],
+   "sources": "Reserves, trade and the balance of payments: Reserve Bank of India and the Ministry of Commerce. Weeks of imports divide the foreign money by goods imports over the past year, or since April 1990 where that is shorter; gold is left out. Other accounts give two weeks or three, depending on the day and on what is counted. Growth: Economic Survey, by financial year. The gold, the devaluation and the politics are from published histories and press reports."
+  }
+ ]
+}
