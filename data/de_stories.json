@@ -1,0 +1,2325 @@
+{
+ "stories": [
+  {
+   "kind": "case",
+   "id": "gas-cutoff-2022",
+   "tab": "de-oilgas",
+   "kicker": "Germany · Oil and gas",
+   "title": "Germany lost its biggest gas supplier. Much of the missing gas had never been for Germany",
+   "dek": "In 2021 Russia supplied more than half of the gas that Germany imported. By September 2022 it supplied none through the main pipe. Industry had warned of ruin and a group of economists had forecast a bad year instead. The answer turned on a question that hardly anybody was asking: how much of all that gas did Germany use?",
+   "from": "2019-01",
+   "to": "2026-10",
+   "stats": [
+    {
+     "value": "{pch:GASIN_Y@2021-01..2023-01|pct0a}",
+     "label": "fall in the gas brought into Germany, 2021 to 2023"
+    },
+    {
+     "value": "{pch:GASOUT_Y@2021-01..2023-01|pct0a}",
+     "label": "fall in the gas sent on to other countries"
+    },
+    {
+     "value": "{pch:GASUSE_Y@2021-01..2023-01|pct0a}",
+     "label": "fall in the gas Germany used"
+    },
+    {
+     "value": "{pch:GDP@2022-07..2023-01|pct1a}",
+     "label": "fall in GDP from the third quarter of 2022 to the first of 2023"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Two forecasts",
+     "body": [
+      "In March 2022, less than two weeks into the war in Ukraine, a group of economists put a number on something that ministers and company heads had called unthinkable. If Russian energy stopped at once, they wrote, Germany would lose between half a per cent and three per cent of its output. That was a recession. It was not a collapse.",
+      "The other side had a serious case, made by people who ran the plants. Gas was in everything. It heated half the homes, and it was both the fuel and the raw material of the chemical industry. You can't run a glass furnace on goodwill. Stop the gas, they said, and one factory after another would stop behind it, because each needs what the last one makes."
+     ]
+    },
+    {
+     "title": "The stop",
+     "body": [
+      "Then it happened, in steps. In June 2022 the flow through Nord Stream, the pipe under the Baltic, was cut by more than half. In July it was cut again. From the start of September nothing came through at all.",
+      "Gas arriving in Germany fell from {v:GASIN@2022-04|num0} terawatt-hours in April to {v:GASIN@2022-09|num0} in September. Over the whole of 2023 the country brought in {pch:GASIN_Y@2021-01..2023-01|pct0a} less than in 2021. If each unit of gas were worth a fixed amount of output, that would have been the end of the argument."
+     ],
+     "chart": {
+      "title": "In, and out again",
+      "from": "2020-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "GASIN",
+        "name": "Gas brought in, TWh a month",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "GASOUT",
+        "name": "Gas sent on to other countries, TWh a month",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-06",
+        "label": "Pipe cut back"
+       },
+       {
+        "at": "2022-09",
+        "label": "Pipe stops"
+       }
+      ],
+      "caption": "Both lines fall, and by similar amounts. The gap between them is what Germany kept, and it changes far less than either line does.",
+      "link": [
+       "#de-oilgas?s=trade",
+       "Germany oil and gas: trade"
+      ]
+     }
+    },
+    {
+     "title": "The gas that was only passing through",
+     "body": [
+      "Look at the second line. Germany is the crossroads of Europe's pipes, and in 2021 it sent on {v:GASOUT_Y@2021-01|num0} terawatt-hours to its neighbours, not far short of half of what came in. In 2023 it sent on {v:GASOUT_Y@2023-01|num0}. So imports fell by {d:GASIN_Y@2021-01..2023-01|num0a} terawatt-hours, and {d:GASOUT_Y@2021-01..2023-01|num0a} of those had been on their way to somebody else.",
+      "What Germany kept fell by {pch:GASKEPT_Y@2021-01..2023-01|pct0a}. That is still a great deal of gas. But it is only about a fifth of the terawatt-hours that went missing at the border. The neighbours had to find their own replacements, and those who lay at the far end of the pipes did not think of it as an accounting effect."
+     ],
+     "quote": "A crossroads looks very busy until you ask how many people live there."
+    },
+    {
+     "title": "Filling the tank",
+     "body": [
+      "The rest came from other places and from doing without. Norway, the Netherlands and Belgium sent more. The first floating terminal for liquefied gas opened at Wilhelmshaven in December 2022, but it came too late to fill the stores for that winter. Those had gone from {v:GASSTORE@2022-03|num0} terawatt-hours in March to {v:GASSTORE@2022-10|num0} in October, bought at some of the highest prices ever paid.",
+      "People also used less: {pch:GASUSE_Y@2021-01..2023-01|pct0a} less in 2023 than in 2021. Some of that was a mild winter. Researchers who took out the weather still found large savings, by factories first and by homes from the spring of 2022. The price helped. A home paid {v:GASPRICE@2021-07|num1} cents for a unit at the end of 2021 and {v:GASPRICE@2023-01|num1} at the start of 2023, even with help from the state."
+     ],
+     "chart": {
+      "title": "The tank",
+      "from": "2019-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "GASSTORE",
+        "name": "Gas in store at the end of the month, TWh",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "GASUSE",
+        "name": "Gas used in the month, TWh",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-10",
+        "label": "Full"
+       }
+      ],
+      "caption": "Green is the stock and orange is what was used that month. At the end of October 2022 there were more than two winter months of use in store. By October 2026 there was a good deal less.",
+      "link": [
+       "#de-oilgas?s=storage",
+       "Germany oil and gas: storage"
+      ]
+     }
+    },
+    {
+     "title": "Who was right",
+     "body": [
+      "GDP fell by {pch:GDP@2022-07..2023-01|pct1a} over that winter. That is inside the range the economists had given, and near the mild end of it. Strictly, their range was measured against a winter in which the gas kept coming, and nobody can observe that one. But no homes went cold by order, and the rationing plans stayed in the drawer.",
+      "The people who ran the plants were not wrong about their plants, though. Output of chemicals was {pch:CHEM@2022-01..2023-01|pct0a} lower in January 2023 than a year before, and in October 2026 it was {pch:CHEM@2022-01..2026-10|pct0a} lower than at the start of 2022. The country managed partly by buying from abroad the things that take most gas to make. Seen from Berlin that is flexibility. Seen from a works that has shut, it is a different word."
+     ],
+     "chart": {
+      "title": "The country and the chemical works",
+      "from": "2019-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "CHEM",
+        "name": "Output of the chemical industry, index",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "PROD",
+        "name": "Output of all industry, index",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-04",
+        "label": "Pandemic"
+       },
+       {
+        "at": "2022-09",
+        "label": "Pipe stops"
+       }
+      ],
+      "caption": "Chemicals drop in 2022 and stay down. Industry as a whole has slid as well, more slowly and for more reasons than gas.",
+      "link": [
+       "#de-economy?s=factories",
+       "Germany economy: factories"
+      ]
+     }
+    },
+    {
+     "title": "What the sum teaches",
+     "body": [
+      "Both sides had the same facts. One asked what each user needed, and added up the needs. The other asked what each user would do if gas cost several times as much, and got a smaller number. Even a little room to change, spread over millions of users and a few months, takes most of the force out of a shock.",
+      "It is not a law that shocks always shrink like this. The winter was warm, the stores were full, and Germany could pay more for a cargo than poorer countries could. Nobody can say how a cold winter would have gone. In 2025 the gas sent on had risen to {v:GASOUT_Y@2025-01|num0} terawatt-hours, so the crossroads is getting busier again."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "A small amount of give goes a long way",
+     "body": "Looking back, three economists find that gas use fell by about a fifth, more in industry than in homes, while the economy as a whole shrank only a little. When almost nothing can be swapped for gas the damage is still far smaller than when nothing can be.",
+     "cite": "Moll, Schularick and Zachmann (2023), *The Power of Substitution: The Great German Gas Debate in Retrospect*, Brookings Papers on Economic Activity."
+    },
+    {
+     "title": "The forecast that started the row",
+     "body": "The authors put the short-run loss from a full stop of Russian energy at between half a per cent and three per cent of GDP. They called it substantial but manageable. Much of the range was a margin for what their model left out.",
+     "cite": "Bachmann, Baqaee, Bayer, Kuhn, Löschel, Moll, Peichl, Pittel and Schularick (2024), *What If? The Macroeconomic and Distributional Effects for Germany of a Stop of Energy Imports from Russia*, Economica."
+    },
+    {
+     "title": "It was not only the weather",
+     "body": "After allowing for temperature, the authors find gas use 23% below normal in the second half of 2022. Industry had begun to cut back in the autumn of 2021, when prices rose. Homes and small firms followed only from March 2022.",
+     "cite": "Ruhnau, Stiewe, Muessel and Hirth (2023), *Natural Gas Savings in Germany during the 2022 Energy Crisis*, Nature Energy."
+    }
+   ],
+   "sources": "Gas brought in, sent on, used and stored, prices for homes, industrial output and GDP are from Eurostat. What Germany kept is calculated here as gas in less gas out; it was used, or put into store. Russia's share of imports and the dates of the cuts are from the Bundesnetzagentur, the network regulator. Gas is counted in terawatt-hours, a measure of the energy in it."
+  },
+  {
+   "kind": "case",
+   "id": "paid-to-borrow-2019",
+   "tab": "de-rates",
+   "kicker": "Germany · Rates and credit",
+   "title": "In 2019 people paid Germany to borrow their money for thirty years",
+   "dek": "On 21 August 2019 the German government offered a bond that paid no interest at all, ever, until the summer of 2050. Investors gave it a little more than they would get back. It was as safe as a promise can be. It has since lost more than half of its price.",
+   "from": "2011-01",
+   "to": "2026-12",
+   "stats": [
+    {
+     "value": "{min:BUND10_D@2019-07-01..2020-12-31|pct2}",
+     "label": "lowest yield on the ten-year bond, in March 2020"
+    },
+    {
+     "value": "€{s:ZEROSOLD|num1}",
+     "label": "what a promise of €100 in August 2050 was worth on the day of the sale (calculated)"
+    },
+    {
+     "value": "€{v:ZERO50@2026-11|num0}",
+     "label": "what the same promise was worth in November 2026 (calculated)"
+    },
+    {
+     "value": "€{v:GOVINT@2021-01|num0} billion",
+     "label": "interest paid by all of German government in 2021, against €{v:GOVINT@2008-01|num0} billion in 2008"
+    }
+   ],
+   "sections": [
+    {
+     "title": "A bond with nothing on it",
+     "body": [
+      "A bond usually pays you something each year and returns your money at the end. This one skipped the first part. You handed over a bit more than a hundred euros and in 2050 you would get a hundred back. The yield was a little below zero.",
+      "It was not a rush. The state had offered two billion euros of it and sold less than half. Still, it sold hundreds of millions of euros' worth, to grown-ups. That summer every German government bond on the market, from the shortest to the longest, had a yield below nothing."
+     ],
+     "chart": {
+      "title": "Under the line",
+      "from": "2011-01",
+      "to": "2026-12",
+      "series": [
+       {
+        "id": "BUND30",
+        "name": "30-year bond",
+        "fmt": "pct1",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "BUND10",
+        "name": "10-year bond",
+        "fmt": "pct1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "BUND2",
+        "name": "2-year bond",
+        "fmt": "pct1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2014-06",
+        "label": "ECB rate below zero"
+       },
+       {
+        "at": "2019-08",
+        "label": "The zero bond"
+       },
+       {
+        "at": "2022-07",
+        "label": "ECB raises rates"
+       }
+      ],
+      "caption": "The two-year yield goes under first and stays there for most of eight years. The thirty-year yield doesn't dip below until 2019. All three come back up together in 2022.",
+      "link": [
+       "#de-rates?s=yields",
+       "Germany rates: live yields"
+      ]
+     }
+    },
+    {
+     "title": "Why anyone would",
+     "body": [
+      "There were at least three sorts of buyer, and none of them was mad. A bank with spare money had to leave it at the central bank, which from June 2014 charged for the privilege: {v:DEPOSIT@2020-01|pct1a} a year by the end of 2019. Next to that, a bond that lost less was a bargain. You can't put ten billion euros under a mattress.",
+      "Some had no choice. An insurer or a pension fund with promises due in 2050 is pushed, by its rules and by good sense, towards something certain to pay out in 2050. And some hoped to sell the bond to somebody else at a higher price, which works for as long as yields keep falling. They had been falling for the better part of forty years."
+     ]
+    },
+    {
+     "title": "The other side of the counter",
+     "body": [
+      "For the borrower it was lovely. All of German government paid €{v:GOVINT@2008-01|num0} billion in interest in 2008. In 2021 it paid €{v:GOVINT@2021-01|num0} billion, on a bigger debt. Families did well too: a new home loan cost {v:MORTGAGE@2011-04|pct1} in the spring of 2011 and {min:MORTGAGE@2019-01..2021-12|pct1} at the lowest.",
+      "Savers saw it the other way, and said so. Economists asked why a state that was being paid to borrow did not borrow more and mend its bridges. The government's answer was that debt outlives the low rates it was taken on at, and that Germany was getting older. Both had a point, and the next few years gave each side something to quote."
+     ],
+     "chart": {
+      "title": "The cheapest years to be in debt",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "GOVINT",
+        "name": "Interest paid by all of government in the year, € billion",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2008-01",
+        "label": "Banking crisis"
+       },
+       {
+        "at": "2021-01",
+        "label": "The low point"
+       }
+      ],
+      "caption": "Old bonds with high interest ran out and were replaced by bonds with none, so the bill went on falling for years after yields did. It is rising now for the same reason the other way round.",
+      "link": [
+       "#de-fiscal?s=debt",
+       "Germany public finances: debt"
+      ]
+     }
+    },
+    {
+     "title": "Safe",
+     "body": [
+      "Then prices rose, the European Central Bank raised rates, and new bonds paid interest again. By November 2026 the thirty-year yield was {v:BUND30@2026-11|pct1}. Nobody will give you a hundred euros for a piece of paper that pays nothing when the one beside it pays that every year.",
+      "So the promise of a hundred euros in 2050 was worth about €{v:ZERO50@2026-11|num0}. Prices in the shops have risen by {pch:CPI@2019-08..2026-11|pct0} since the sale, so in the money of 2019 it was worth about €{v:ZEROREAL@2026-11|num0}. The state has not missed anything. It will pay the hundred euros on the day. The holders bought the safest thing in Europe and it did exactly what it said."
+     ],
+     "quote": "The bond was certain to pay. Nobody had promised what it would be worth while you waited.",
+     "chart": {
+      "title": "What a hundred euros in 2050 has been worth",
+      "from": "2019-08",
+      "to": "2026-12",
+      "series": [
+       {
+        "id": "ZERO50",
+        "name": "Worth today, €",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "ZEROREAL",
+        "name": "The same in 2019 prices, €",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-12",
+        "label": "Highest"
+       },
+       {
+        "at": "2022-07",
+        "label": "ECB raises rates"
+       }
+      ],
+      "caption": "Most of the fall came in 2022, when yields rose fastest. The blue line has to come back to a hundred by August 2050, whatever happens on the way.",
+      "link": [
+       "#de-rates?s=history",
+       "Germany rates: history"
+      ]
+     }
+    },
+    {
+     "title": "Two kinds of risk",
+     "body": [
+      "The usual question about a bond is whether you will get your money back. With Germany the answer is so plainly yes that people stopped asking the other one, which is what happens if you need it early, or if a hundred euros buys less by then. The longer the bond and the lower its interest, the bigger that second risk, and this bond was as long and as low as they come.",
+      "It isn't settled that the buyers were foolish. Had there been another long slump, yields could have gone lower still and they would have looked clever; the same promise was worth €{max:ZERO50@2019-08..2021-12|num0} at the end of 2020. A price of a hundred and something for a hundred euros in thirty years was a forecast, that nothing much would happen for a very long time."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "People pay extra for safety",
+     "body": "Two economists measured how much less the American government pays because its debt is safe and easy to sell. From 1926 to 2008 it came to about 0.7 percentage points a year. When there is more such debt about, the discount shrinks.",
+     "cite": "Krishnamurthy and Vissing-Jorgensen (2012), *The Aggregate Demand for Treasury Debt*, Journal of Political Economy."
+    },
+    {
+     "title": "Too few safe places for the money",
+     "body": "The world's savings have grown faster than the few rich countries that issue safe debt. The authors argue that the price of such debt has been pushed up, and safe interest rates down, for decades. Yields near zero are what the end of that road looks like.",
+     "cite": "Caballero, Farhi and Gourinchas (2017), *The Safe Assets Shortage Conundrum*, Journal of Economic Perspectives."
+    },
+    {
+     "title": "Below zero, banks behave differently",
+     "body": "Banks did not like to charge ordinary savers, so the negative rate ate into the earnings of those with most deposits. In one market for large loans, these banks lent less than others after 2014, and to riskier firms.",
+     "cite": "Heider, Saidi and Schepens (2019), *Life below Zero: Bank Lending under Negative Policy Rates*, Review of Financial Studies."
+    }
+   ],
+   "sources": "Yields, the yield curve and mortgage rates are from the Bundesbank, the deposit rate from the European Central Bank, interest payments and consumer prices from Eurostat. The worth of the 2050 bond is calculated here from the Bundesbank's curve for the years still to run. It is close to the market price, not equal to it: at the sale itself buyers paid €103.61 on average. The size and terms of the sale are from the German Finance Agency and the Bundesbank. Lines are monthly averages."
+  },
+  {
+   "kind": "case",
+   "id": "target-trillion",
+   "tab": "de-liquidity",
+   "kicker": "Germany · Liquidity",
+   "title": "The euro owes Germany a trillion euros, and it is not clear that anyone borrowed it",
+   "dek": "In the books of the Bundesbank there is a claim of about a trillion euros on the rest of the euro area. It pays for no weapons and buys no bridges, and no parliament voted for it. It grew twice, for two quite different reasons, and the number looks the same both times.",
+   "from": "2008-05",
+   "to": "2026-10",
+   "stats": [
+    {
+     "value": "€{v:TARGET@2008-05|num0} billion",
+     "label": "owed to the Bundesbank through TARGET in May 2008"
+    },
+    {
+     "value": "€{max:TARGET@2011-01..2013-12|num0} billion",
+     "label": "at the height of the euro crisis, in {maxd:TARGET@2011-01..2013-12}"
+    },
+    {
+     "value": "€{max:TARGET@2008-05..2026-10|num0} billion",
+     "label": "the most so far, in {maxd:TARGET@2008-05..2026-10}"
+    },
+    {
+     "value": "€{v:TARGET@2026-10|num0} billion",
+     "label": "in October 2026"
+    }
+   ],
+   "sections": [
+    {
+     "title": "How to be owed money by accident",
+     "body": [
+      "Suppose a firm in Milan buys a machine from Stuttgart. Its bank sends the euros. The Italian bank's account at the Banca d'Italia goes down, the German bank's account at the Bundesbank goes up, and the machine goes over the Alps on a lorry.",
+      "The two central banks now have a loose end. The Bundesbank owes a German bank money that it never received from anyone. So the system that carries the payment, which is called TARGET, writes down a claim for the Bundesbank and a debt for the Banca d'Italia, and moves both to the European Central Bank. If a payment goes the other way tomorrow it cancels out. For the first years of the euro it mostly did."
+     ]
+    },
+    {
+     "title": "The first climb: money running home",
+     "body": [
+      "Then the payments stopped cancelling. From 2008 banks in Germany and elsewhere no longer wanted to lend to banks in Spain, Italy, Greece, Ireland and Portugal. Savers there moved money north to be on the safe side. Every euro that moved added to the Bundesbank's claim. It went from €{v:TARGET@2008-05|num0} billion to €{max:TARGET@2011-01..2013-12|num0} billion by {maxd:TARGET@2011-01..2013-12}.",
+      "You could see the fear in another place. Italy paid {max:ITGAP@2011-01..2012-12|pp1a} more than Germany to borrow for ten years at the worst moment. When the head of the European Central Bank said in July 2012 that it would do whatever it took to keep the euro, both lines turned round within weeks."
+     ],
+     "chart": {
+      "title": "One claim, and the fear that came with it",
+      "from": "2008-05",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "TARGET",
+        "name": "Owed to the Bundesbank, € billion",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "ITGAP",
+        "name": "Italy pays more than Germany by, % points",
+        "fmt": "num1",
+        "color": "var(--color-bad)",
+        "right": true
+       }
+      ],
+      "notes": [
+       {
+        "at": "2012-08",
+        "label": "Crisis peak"
+       },
+       {
+        "at": "2015-03",
+        "label": "Bond buying starts"
+       },
+       {
+        "at": "2022-12",
+        "label": "Highest"
+       }
+      ],
+      "caption": "Up to 2014 the two lines rise and fall together. After 2015 the blue one climbs well past its old peak while the red one stays far below its own. Whatever drove the second climb, it wasn't the same panic.",
+      "link": [
+       "#de-liquidity",
+       "Germany liquidity"
+      ]
+     }
+    },
+    {
+     "title": "The second climb: a big shopper with a German account",
+     "body": [
+      "From March 2015 the euro area's central banks bought bonds, until they held €{max:EUROBONDS@2015-01..2023-12|num0} billion of them. The Banca d'Italia bought Italian bonds. But the people it bought them from were often investment houses in London or New York, and those kept their euros at a bank in Frankfurt.",
+      "So an Italian purchase of an Italian bond ended up as money in Germany, and the Bundesbank's claim went up. Nobody had run from anywhere. By the end of 2017 it stood at €{v:TARGET@2017-12|num0} billion, more than at the height of the crisis, while Italy's extra cost was {v:ITGAP@2017-12|pp1a}."
+     ],
+     "chart": {
+      "title": "What stood behind each climb",
+      "from": "2008-05",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "EUROLOANS",
+        "name": "Lent to banks by euro area central banks, € billion",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "EUROBONDS",
+        "name": "Bonds they held, € billion",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "TARGET",
+        "name": "Owed to the Bundesbank, € billion",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2012-03",
+        "label": "Loans to banks"
+       },
+       {
+        "at": "2015-03",
+        "label": "Bond buying starts"
+       }
+      ],
+      "caption": "In the first climb central banks were replacing loans that private banks had called in: orange goes up. In the second they were buying bonds: green goes up. The second orange hump, from 2020 to 2022, is cheap pandemic lending. The blue line can't tell you which.",
+      "link": [
+       "#de-liquidity",
+       "Germany liquidity"
+      ]
+     }
+    },
+    {
+     "title": "Is it a loan?",
+     "body": [
+      "Some German economists said that it was, and a frightening one. The Bundesbank had been made to lend hundreds of billions to its neighbours, with no limit, no date for repayment and no vote. If a country left the euro, who would pay? The claim is real, it is in the accounts, and in the years when interest rates were nothing it earned nothing.",
+      "The reply is that the claim is on the whole system and not on Italy or Spain. If a country left and did not settle, the loss would be shared by all who stayed, each in line with its stake in the European Central Bank. Germany's stake is the largest, a little over a quarter. And if the euro itself broke up, this would be one item on a long list. Which of these comforts you depends on how likely you think that is, and the data can't tell you."
+     ],
+     "quote": "It is less like a loan than like the high-water mark that shows where the money came to rest."
+    },
+    {
+     "title": "Reading the number",
+     "body": [
+      "The bonds are now being allowed to run out. The euro area's central banks hold {pch:EUROBONDS@2022-12..2026-10|pct0a} fewer than at the end of 2022. The claim has come down by {pch:TARGET@2022-12..2026-10|pct0a}, to €{v:TARGET@2026-10|num0} billion in October 2026. Money that has settled in Frankfurt seems to be in no hurry to leave.",
+      "It is tempting to treat a large number as a thermometer. This one was a fairly good thermometer in 2011. By 2017 it was measuring where investment houses do their banking. When the same reading can come from two causes, look for a second instrument before calling the doctor."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "The case for alarm",
+     "body": "The authors were among the first to put these balances in front of the public. They argue that the claims were a hidden rescue: they stood in for private money that had stopped flowing, and paid for a large part of the deficits of Greece and Portugal and the flight of money from Ireland.",
+     "cite": "Sinn and Wollmershäuser (2012), *Target Loans, Current Account Balances and Capital Flows: The ECB's Rescue Facility*, International Tax and Public Finance."
+    },
+    {
+     "title": "The case for calm",
+     "body": "This paper takes the balances through the books of the central banks one step at a time, and looks at the risk to Germany if the euro broke up. An early version found the cost from losing this income to be fairly small.",
+     "cite": "Whelan (2014), *TARGET2 and Central Bank Balance Sheets*, Economic Policy."
+    },
+    {
+     "title": "The second climb had other causes",
+     "body": "Economists at the European Central Bank link the rise after 2015 closely to the way the bond purchases were carried out. What counts is where the seller keeps its account, not where the bond comes from. They speak for themselves and not for the bank.",
+     "cite": "Eisenschmidt, Kedan, Schmitz, Adalid and Papsdorf (2017), *The Eurosystem's Asset Purchase Programme and TARGET Balances*, ECB Occasional Paper 196."
+    }
+   ],
+   "sources": "The Bundesbank's claim, loans to banks and bond holdings are from the European Central Bank; ten-year yields are from Eurostat. The claim is as it stood at the end of each month. Loans and bonds are averages of the weeks in each month and cover all euro area central banks together. The gap between Italy and Germany is calculated here from monthly average yields."
+  },
+  {
+   "kind": "case",
+   "id": "dax-dividends",
+   "tab": "de-markets",
+   "kicker": "Germany · Market overview",
+   "title": "The DAX looks taller than the others because it is standing on its dividends",
+   "dek": "Every evening the news gives the DAX, the S&P 500 and the FTSE 100 one after another, as if they were the same sort of thing. They aren't. The DAX quietly adds in every dividend its companies have paid. The other two leave them out. Take them away and nearly half of the DAX's rise since 2013 goes with them.",
+   "from": "2013-03",
+   "to": "2026-12",
+   "stats": [
+    {
+     "value": "{pch:DAX13@2013-03..2026-11|spct0}",
+     "label": "the DAX as quoted, March 2013 to November 2026"
+    },
+    {
+     "value": "{pch:PRICE13@2013-03..2026-11|spct0}",
+     "label": "the same companies by share price alone"
+    },
+    {
+     "value": "{s:DIVPACE|pct1} a year",
+     "label": "what the dividends added (calculated)"
+    },
+    {
+     "value": "{pch:SPX13@2013-03..2026-11|spct0}",
+     "label": "the S&P 500, also by share price alone, in dollars"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Two ways to keep score",
+     "body": [
+      "When a company pays a dividend its share price falls by about as much. That is fair enough: the money was inside the company and now it isn't. An index of share prices simply records the fall. By that way of counting, a company that hands its owners a pile of cash has made them poorer.",
+      "The other way is to pretend that each dividend is used at once to buy more shares. Then nothing is lost, and the index shows what an owner would have had. The DAX has been quoted like that since it began in 1988. The index people put in the headlines for New York, London and Tokyo is the first kind."
+     ]
+    },
+    {
+     "title": "The same forty companies, twice",
+     "body": [
+      "There is also a DAX without dividends. Hardly anyone mentions it. The figures here begin in March 2013, so put both at a hundred in that month and let them run.",
+      "By November 2026 the famous one was at {v:DAX13@2026-11|num0} and the plain one was at {v:PRICE13@2026-11|num0}. Same companies, same days, same prices. The whole gap is dividends, and dividends on dividends. It makes up {s:DIVSHARE|pct0} of the rise that people think of as the DAX."
+     ],
+     "chart": {
+      "title": "One index, counted twice",
+      "from": "2013-03",
+      "to": "2026-12",
+      "series": [
+       {
+        "id": "DAX13",
+        "name": "DAX as quoted, with dividends",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "PRICE13",
+        "name": "DAX by share prices alone",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-03",
+        "label": "Pandemic"
+       },
+       {
+        "at": "2022-09",
+        "label": "Energy crisis"
+       }
+      ],
+      "caption": "In any one week you can't tell them apart. The gap opens so slowly that you would never notice it happening, which is how most of the money in shares has ever been made.",
+      "link": [
+       "#de-markets",
+       "Germany market overview"
+      ]
+     }
+    },
+    {
+     "title": "A record is a matter of definition",
+     "body": [
+      "This matters most on the days when the news is excited. After the fall of 2022 the DAX as quoted passed its old monthly high in June 2023, and there were headlines. The plain one took until February 2024. For eight months Germany had a record or did not have one, according to whether you counted the cash.",
+      "It works against Germany as well as for it. In a year when share prices go nowhere the DAX still creeps up by the dividend, {min:PAYOUT@2014-03..2026-11|pct1} to {max:PAYOUT@2014-03..2026-11|pct1} in the years since 2013. A flat DAX is really a small fall."
+     ],
+     "quote": "If your index can't go sideways without rising, be careful what you call a record."
+    },
+    {
+     "title": "The fair race",
+     "body": [
+      "People like to put the DAX beside the S&P 500 and say that Germany hasn't kept up, or has. Do it with like and like, by share price alone, and the plain DAX rose {pch:PRICE13@2013-03..2026-11|pct0} while the American index rose {pch:SPX13@2013-03..2026-11|pct0}.",
+      "The usual comparison sets the DAX with its dividends against America without. That makes the gap look smaller than it was. It doesn't make it vanish. American companies also pay out less as dividends and spend more on buying back their own shares, which pushes the price up instead. So even the fair race isn't perfectly fair: part of what a German company posts to its owners, an American one leaves in the price."
+     ],
+     "chart": {
+      "title": "Like with like",
+      "from": "2013-03",
+      "to": "2026-12",
+      "series": [
+       {
+        "id": "SPX13",
+        "name": "S&P 500, prices alone, in dollars",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "DAX13",
+        "name": "DAX with dividends",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "PRICE13",
+        "name": "DAX, prices alone",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-03",
+        "label": "Pandemic"
+       }
+      ],
+      "caption": "Red and orange are the pair to compare. Blue and red is the pair you are usually shown. The two markets are in different currencies, which moves the picture from year to year.",
+      "link": [
+       "#markets?s=equities",
+       "Global markets: equities"
+      ]
+     }
+    },
+    {
+     "title": "Which one is true",
+     "body": [
+      "The best case for the DAX is that it has it right and everybody else has it wrong. Owners do get the dividends. An index that leaves them out is measuring something that nobody owns, and over a working life the difference is most of a pension. If one of these numbers ought to carry a warning, it is the S&P 500 on the evening news.",
+      "The case against is that no real person gets the DAX either. They pay tax on the dividend, and many of them spend it. Both numbers are honest answers, to different questions. Before asking how a thing has done, ask what has been put in and what has been left out. It is a good question for house prices, too, which leave out the rent."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "The missing dividends mislead people",
+     "body": "The authors find that papers write more gloomily about the market on days when many companies pay dividends, because the index drops. Funds draw money by beating an index that leaves the dividends out. They would like returns shown with dividends as a matter of course.",
+     "cite": "Hartzmark and Solomon (2022), *Reconsidering Returns*, Review of Financial Studies."
+    },
+    {
+     "title": "Two pockets for the same money",
+     "body": "In theory a euro of dividend and a euro of price gain are the same euro. In practice many investors, including professionals, keep them in separate pockets and judge a share by its price alone.",
+     "cite": "Hartzmark and Solomon (2019), *The Dividend Disconnect*, Journal of Finance."
+    },
+    {
+     "title": "Count the income and the ranking changes",
+     "body": "This study gathers returns in 16 rich countries since 1870 with the income put in: dividends for shares, rent for homes. Counted like that, homes did about as well as shares over the whole period, with fewer frights. Prices alone would never have shown it.",
+     "cite": "Jordà, Knoll, Kuvshinov, Schularick and Taylor (2019), *The Rate of Return on Everything, 1870–2015*, Quarterly Journal of Economics."
+    }
+   ],
+   "sources": "Both versions of the DAX are STOXX's, by way of Yahoo Finance, as monthly averages of the daily closes; the index grew from 30 companies to 40 in September 2021. The S&P 500 is its close at the end of each month, in dollars. Everything is set to 100 in March 2013, when our figures for the plain DAX begin. The DAX assumes that dividends are put back in full, with no tax or fees."
+  },
+  {
+   "kind": "case",
+   "id": "factories-less-worth-more",
+   "tab": "de-economy",
+   "kicker": "Germany · Economy",
+   "title": "German factories make a lot less than they did. What they make is worth more, so the loss is smaller than it looks",
+   "dek": "The output of German factories has been falling since 2018. It fell before the pandemic, before the gas ran short and before the war. By that measure the country is losing its industry. By another one, which gets much less attention, it is mostly changing what its industry does. The two can't both be the whole story.",
+   "from": "2005-01",
+   "to": "2026-10",
+   "stats": [
+    {
+     "value": "{pch:MADE18@2018-01..2025-01|pct0a}",
+     "label": "fall in what factories make, 2018 to 2025"
+    },
+    {
+     "value": "{pch:ADDED18@2018-01..2025-01|pct0a}",
+     "label": "fall in what factories add to the economy over the same years, after inflation"
+    },
+    {
+     "value": "{v:FACTORYJOBS@2026-07|num1} million",
+     "label": "people working in manufacturing in the third quarter of 2026, against {v:FACTORYJOBS@2019-07|num1} million in 2019"
+    },
+    {
+     "value": "{max:MANUF@2005-01..2026-10|num0}",
+     "label": "the highest reading of the output index, in {maxd:MANUF@2005-01..2026-10}"
+    }
+   ],
+   "sections": [
+    {
+     "title": "A fall that started too early",
+     "body": [
+      "Ask why German industry is in trouble and most people will say energy. It is a good answer to a different question. Factory output was at its highest in {maxd:MANUF@2005-01..2026-10}. By the end of 2019, with Russian gas flowing and nobody yet wearing a mask, it was already {pch:MANUF@2017-11..2019-12|pct0a} lower.",
+      "Cars went first. In 2018 a new European test for exhaust fumes left finished cars standing in fields, waiting for papers. That was supposed to last a few months. The papers came. The old volume of cars didn't."
+     ],
+     "chart": {
+      "title": "Before anything had happened",
+      "from": "2005-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "MANUF",
+        "name": "Factory output, index",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "CARMAKING",
+        "name": "Cars, index",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2009-01",
+        "label": "Banking crisis"
+       },
+       {
+        "at": "2020-04",
+        "label": "Pandemic"
+       },
+       {
+        "at": "2022-09",
+        "label": "Gas stops"
+       }
+      ],
+      "caption": "Compare the two crises with the long slope between 2018 and 2020. After 2009 output climbed back above its old level within a few years. After 2018 it never has.",
+      "link": [
+       "#de-economy?s=factories",
+       "Germany economy: factories"
+      ]
+     }
+    },
+    {
+     "title": "Two gauges",
+     "body": [
+      "The usual index counts what comes out of the factory gate: how many cars, how many tonnes of plastic. The national accounts ask something else. They take what a factory sells, subtract what it bought in, and call the rest value added. That is what pays the wages and the profits.",
+      "For years the two went up and down together, with value added rising a little faster, and nobody had to choose. Since 2018 it matters which one you pick. Output fell by {pch:MADE18@2018-01..2025-01|pct0a} by 2025. Value added, with inflation taken out, fell by {pch:ADDED18@2018-01..2025-01|pct0a}."
+     ],
+     "quote": "One gauge weighs what leaves the factory. The other asks what it was worth to have made it there.",
+     "chart": {
+      "title": "The gap that opened after 2018",
+      "from": "2005-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "ADDED18",
+        "name": "What factories add, after inflation, 2018 = 100",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "MADE18",
+        "name": "What factories make, 2018 = 100",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2018-01",
+        "label": "Both at 100"
+       }
+      ],
+      "caption": "Up to 2018 both lines climb and stumble in the same years, the green one a little faster. Since then the blue one has fallen more than twice as far.",
+      "link": [
+       "#de-economy?s=industries",
+       "Germany economy: industries"
+      ]
+     }
+    },
+    {
+     "title": "How to make less and lose little",
+     "body": [
+      "One way is to stop making the cheap ones. If a firm drops its small car and sells more of the large, the count of cars falls further than the money does. Another is to keep the drawing office at home and move the assembly line to Hungary or China. The design, the software and the brand still count as German value added. The car doesn't count as German output.",
+      "How much each of these explains isn't settled, and part of the gap may be a matter of measuring. Working out the real value of a better car is hard, and first guesses get revised. But both gauges point down. They argue about how far."
+     ]
+    },
+    {
+     "title": "The people in between",
+     "body": [
+      "Fewer people work there now. Manufacturing had {v:FACTORYJOBS@2019-07|num1} million workers in the summer of 2019 and {v:FACTORYJOBS@2026-07|num1} million in the summer of 2026. Over the same years public services, schools and health went from {v:CAREJOBS@2019-07|num1} million to {v:CAREJOBS@2026-07|num1} million, so that the total hardly shows it.",
+      "A total is not much comfort to a toolmaker in a small town with one large works. An engineer moved to design has gained something. Someone on the line that went abroad has lost a trade learnt over years, and the hospital that is hiring may be in another town and pay less."
+     ],
+     "chart": {
+      "title": "Where the work went",
+      "from": "2005-01",
+      "to": "2026-09",
+      "series": [
+       {
+        "id": "FACTORYJOBS",
+        "name": "Manufacturing, millions of people",
+        "fmt": "num1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "CAREJOBS",
+        "name": "Public services, schools and health, millions",
+        "fmt": "num1",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2019-07",
+        "label": "Factory jobs turn down"
+       }
+      ],
+      "caption": "Factory jobs held up well for a decade after 2009, which few other rich countries managed. The turn comes in 2019 and has not stopped.",
+      "link": [
+       "#de-economy?s=labour",
+       "Germany economy: labour"
+      ]
+     }
+    },
+    {
+     "title": "Which one to believe",
+     "body": [
+      "If you are worried about ports, power stations or the firm that supplies the bolts, the output index is the honest one. Bolts are bought by the car, not by the euro. If you want to know whether industry still pays its way, look at value added.",
+      "The hopeful case is that Germany is doing what rich countries do, and making fewer, better things. The worried case is that design follows the factory sooner or later, because engineers learn from the shop floor, and that the second gauge is only the first one running late. Ten more years will tell. In the meantime, when somebody quotes a number about industry, it is worth asking whether it was weighed or priced."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Rich countries lost factory jobs before factory output",
+     "body": "Looking across many countries, the author finds that rich ones have lost a great many factory jobs but held on to a surprisingly good share of factory output, counted at constant prices. Poorer countries now turn away from industry sooner, and at lower incomes.",
+     "cite": "Rodrik (2016), *Premature Deindustrialization*, Journal of Economic Growth."
+    },
+    {
+     "title": "Why it held up for so long",
+     "body": "In the 1990s Germany was called the sick man of Europe. The authors argue that its recovery owed more to wage bargaining moving down to the level of the firm than to the government's labour reforms. That kept costs in check and factories at home.",
+     "cite": "Dustmann, Fitzenberger, Schönberg and Spitz-Oener (2014), *From Sick Man of Europe to Economic Superstar: Germany's Resurgent Economy*, Journal of Economic Perspectives."
+    },
+    {
+     "title": "Trade gave as well as took",
+     "body": "From 1988 to 2008 areas that competed with imports from China and eastern Europe lost jobs, and areas that exported gained more. Overall the authors find a gain, nearly all of it from eastern Europe. Their figures stop before the years on this page.",
+     "cite": "Dauth, Findeisen and Suedekum (2014), *The Rise of the East and the Far East: German Labor Markets and Trade Integration*, Journal of the European Economic Association."
+    }
+   ],
+   "sources": "Factory output, value added and jobs are from Eurostat. The two lines set to 100 in 2018 are calculated here from averages of full calendar years. Value added is after inflation and adjusted for the season; it is revised for several years after it first appears. Public services, schools and health is Eurostat's group for public administration, education, health and social work."
+  },
+  {
+   "kind": "case",
+   "id": "debt-brake-2009",
+   "tab": "de-fiscal",
+   "kicker": "Germany · Public finances and debt",
+   "title": "Germany's debt shrank for nine years as a share of GDP, and almost none of it was repaid",
+   "dek": "In 2009 Germany wrote into its constitution that the state may hardly borrow. Ten years later its debt was the envy of Europe. The rule got the credit. But look at the debt in euros and it has scarcely moved, and that tells you something about debt that the rule doesn't.",
+   "from": "2007-10",
+   "to": "2026-06",
+   "stats": [
+    {
+     "value": "{v:DEBTPCT@2010-10|pct0} to {v:DEBTPCT@2019-10|pct0}",
+     "label": "public debt as a share of GDP, end of 2010 to end of 2019"
+    },
+    {
+     "value": "{pch:DEBTEUR@2010-10..2019-10|pct0a}",
+     "label": "how much smaller the debt itself became over those nine years"
+    },
+    {
+     "value": "{v:INTPCT@2010-01|pct1} to {v:INTPCT@2019-01|pct1}",
+     "label": "interest on it as a share of GDP, 2010 and 2019"
+    },
+    {
+     "value": "{v:DEBTPCT@2026-04|pct0}",
+     "label": "debt as a share of GDP in the spring of 2026"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The rule",
+     "body": [
+      "After the banking crisis of 2008 the state had rescued banks, paid for shorter hours and lost a good deal of tax. Debt went from {v:DEBTPCT@2007-10|pct0} of GDP to {v:DEBTPCT@2010-10|pct0} in three years. In 2009 parliament changed the constitution. In normal times the federal government might borrow about a third of one per cent of GDP a year, and the states nothing. It is called the debt brake.",
+      "The idea was popular. Voters who had just watched other countries lose the trust of their lenders could see the point."
+     ]
+    },
+    {
+     "title": "The success",
+     "body": [
+      "Then the numbers came right. By the end of 2019 debt was {v:DEBTPCT@2019-10|pct0} of GDP. France had started from almost the same place in 2008 and was at {v:DEBTFR@2019-10|pct0}. The federal government borrowed nothing on balance in six years running, and the habit got a name of its own, the black zero."
+     ],
+     "chart": {
+      "title": "Two neighbours",
+      "from": "2007-10",
+      "to": "2026-06",
+      "series": [
+       {
+        "id": "DEBTFR",
+        "name": "France, debt as a share of GDP",
+        "fmt": "pct0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "DEBTPCT",
+        "name": "Germany, debt as a share of GDP",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2009-07",
+        "label": "Debt brake"
+       },
+       {
+        "at": "2020-04",
+        "label": "Brake suspended"
+       },
+       {
+        "at": "2025-03",
+        "label": "Brake loosened"
+       }
+      ],
+      "caption": "The two start side by side. France's debt goes on climbing. Germany's peaks at the end of 2010 and falls for nine years.",
+      "link": [
+       "#de-fiscal?s=debt",
+       "Germany public finances: debt"
+      ]
+     }
+    },
+    {
+     "title": "The sum",
+     "body": [
+      "Now look at the euros. At the end of 2010 Germany owed €{v:DEBTEUR@2010-10|num0} billion. At the end of 2019 it owed €{v:DEBTEUR@2019-10|num0} billion. Nearly a decade of virtue had taken {pch:DEBTEUR@2010-10..2019-10|pct0a} off it.",
+      "What shrank the ratio was the bottom half. The economy grew and prices rose, so the same debt weighed less each year. Had Germany neither repaid nor borrowed a single euro after 2010, the ratio would still have dropped to {v:DEBTFROZEN@2019-10|pct0}. The repaying did the last point or so."
+     ],
+     "quote": "Debt is rarely paid off. It is outgrown.",
+     "chart": {
+      "title": "With and without the repaying",
+      "from": "2010-10",
+      "to": "2026-06",
+      "series": [
+       {
+        "id": "DEBTFROZEN",
+        "name": "If the debt had stayed at its 2010 amount (calculated)",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "DEBTPCT",
+        "name": "What happened",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2020-04",
+        "label": "Pandemic"
+       },
+       {
+        "at": "2025-03",
+        "label": "Brake loosened"
+       }
+      ],
+      "caption": "The lines are never more than a few points apart in the first nine years, and by 2019 they have met. The gap after 2020 is new borrowing. Even with it, the ratio is far below where it was in 2010.",
+      "link": [
+       "#de-fiscal?s=debt",
+       "Germany public finances: debt"
+      ]
+     }
+    },
+    {
+     "title": "A present from the lenders",
+     "body": [
+      "This doesn't make the rule useless. Standing still is hard. Between a debt that grows by a bit each year and one that doesn't there is a good deal of saying no to ministers, and France shows what happens otherwise.",
+      "But the saying no was made easier. Germany's balance improved from a deficit of {v:BALANCE@2010-01|pct1a} of GDP in 2010 to a surplus of {v:BALANCE@2019-01|pct1} in 2019. Over the same years its interest bill fell from {v:INTPCT@2010-01|pct1} of GDP to {v:INTPCT@2019-01|pct1}. More than a quarter of the improvement was a smaller bill for interest, from investors who had decided that Germany was so safe that they would lend to it for nothing."
+     ]
+    },
+    {
+     "title": "The bill for standing still",
+     "body": [
+      "Critics say the brake was paid for in bridges. All through the 2010s public investment sat between {min:INVESTPCT@2010-01..2019-01|pct1} and {max:INVESTPCT@2010-01..2019-01|pct1} of GDP, low for a rich country, and there was a growing list of things that needed mending. Defenders answer that no rule forbade investment, that governments chose to spend on other things, and that a state which can't say no in good times won't manage it in bad ones.",
+      "The bad ones came. The brake was suspended from 2020. In November 2023 the constitutional court stopped the government moving sixty billion euros of unused pandemic credit to climate projects, and the coalition fell apart over the budget a year later. In March 2025 parliament changed the constitution again: defence spending above one per cent of GDP no longer counts, the states may borrow a little, and there is a fund of €500 billion for infrastructure."
+     ]
+    },
+    {
+     "title": "What to watch",
+     "body": [
+      "The ratio has stopped falling. It was {v:DEBTPCT@2026-04|pct0} in the spring of 2026, up from {min:DEBTPCT@2024-01..2025-12|pct0} at its lowest in 2025, and interest took {v:INTPCT@2025-01|pct1} of GDP in 2025 where it had taken {min:INTPCT@2010-01..2025-01|pct1} at the least.",
+      "So don't ask only how much a country borrows. Ask whether its economy is growing faster than its debt, and what the debt costs. Germany had growth and free money in the 2010s and used neither to build very much. Now it wants to build, with slow growth and lenders who expect to be paid. Whether that is wise depends mostly on what gets built."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "When interest is lower than growth",
+     "body": "If the economy grows faster than the interest on safe debt, a government can roll its debt over and see it shrink as a share of income, without raising taxes. The author points out that this has been usual in America and not an exception. He does not say that debt is therefore free.",
+     "cite": "Blanchard (2019), *Public Debt and Low Interest Rates*, American Economic Review."
+    },
+    {
+     "title": "Do rules work?",
+     "body": "Pulling together 30 studies, the authors find that fiscal rules seem to hold deficits down. The effect gets weaker once you allow for the fact that careful countries are the ones that choose rules, and that journals prefer clear results.",
+     "cite": "Heinemann, Moessinger and Yeter (2018), *Do Fiscal Rules Constrain Fiscal Policy? A Meta-Regression-Analysis*, European Journal of Political Economy."
+    },
+    {
+     "title": "The trouble with designing one",
+     "body": "A rule should be simple, bend in a crisis and be hard to dodge. The authors, at the International Monetary Fund, look at how countries have tried to have all three and how they pull against each other. They find that rules can help to restrain deficits even when they are not kept.",
+     "cite": "Eyraud, Debrun, Hodge, Lledó and Pattillo (2018), *Second-Generation Fiscal Rules: Balancing Simplicity, Flexibility, and Enforceability*, IMF Staff Discussion Note."
+    }
+   ],
+   "sources": "Everything in figures is from Eurostat and covers all levels of government, not only the federal one that the brake mostly binds. The line for unchanged debt is calculated here: the amount owed at the end of 2010, divided by the GDP of the four quarters up to each date. The terms of the rule and its changes are from the constitution and the record of parliament. The court's ruling is that of the Federal Constitutional Court of 15 November 2023."
+  },
+  {
+   "kind": "case",
+   "id": "china-customer",
+   "tab": "de-external",
+   "kicker": "Germany · Balance of payments and trade",
+   "title": "China was the perfect customer for Germany, until it learned to make what it was buying",
+   "dek": "For twenty years the bargain looked perfect. China was building factories and Germany makes the machines that go in them. China's new middle class wanted cars and Germany had some. Then sales stopped growing and began to fall, while the ships coming the other way kept getting fuller.",
+   "from": "2000-01",
+   "to": "2025-12",
+   "stats": [
+    {
+     "value": "€{max:TOCHINA@2000-01..2025-01|num0} billion",
+     "label": "the most Germany has sold to China in a year, in {maxd:TOCHINA@2000-01..2025-01|yr}"
+    },
+    {
+     "value": "€{v:TOCHINA@2025-01|num0} billion",
+     "label": "sold in 2025"
+    },
+    {
+     "value": "€{v:FROMCHINA@2025-01|num0} billion",
+     "label": "bought from China in 2025"
+    },
+    {
+     "value": "{pch:CARSTOCHINA@2022-01..2025-01|pct0a}",
+     "label": "fall in sales of new cars to China, 2022 to 2025"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The perfect customer",
+     "body": [
+      "In 2000 Germany sold €{v:TOCHINA@2000-01|num0} billion of goods to China. In 2010 it sold €{v:TOCHINA@2010-01|num0} billion. While southern Europe was being told to tighten its belt, German firms were running extra shifts for Shenyang.",
+      "Economists have a picture of trade in which each country does what it is best at and both gain. This looked like a photograph of it. One side sold shirts and telephones, the other sold the machines that made them. The figures for {maxd:TOCHINA@2000-01..2025-01|yr} were the highest ever, at €{max:TOCHINA@2000-01..2025-01|num0} billion."
+     ],
+     "chart": {
+      "title": "What went out and what came in",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "FROMCHINA",
+        "name": "Bought from China, € billion a year",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "TOCHINA",
+        "name": "Sold to China, € billion a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2001-01",
+        "label": "China joins the WTO"
+       },
+       {
+        "at": "2022-01",
+        "label": "Sales peak"
+       }
+      ],
+      "caption": "The lines run close together until 2020. Since then red has pulled away upwards and blue has turned down. The spike in red in 2022 is partly a one-off.",
+      "link": [
+       "#de-external?s=uschina",
+       "Germany trade: the US and China"
+      ]
+     }
+    },
+    {
+     "title": "The turn",
+     "body": [
+      "Three years later it was €{v:TOCHINA@2025-01|num0} billion. Purchases from China were €{v:FROMCHINA@2025-01|num0} billion, so that Germany bought about €{v:CHINAGAP@2025-01|num0a} billion more than it sold. China took {max:CHINASHARE@2000-01..2025-01|pct1} of all German exports in {maxd:CHINASHARE@2000-01..2025-01|yr} and {v:CHINASHARE@2025-01|pct1} in 2025.",
+      "It is easy to blame a weak Chinese economy, and it was weak: a long slump in building had left people careful with money. But a weak economy buys less of everything. This one bought less of some things in particular."
+     ]
+    },
+    {
+     "title": "It is mostly cars",
+     "body": [
+      "Sales of machinery slipped by {pch:MACHCHINA@2022-01..2025-01|pct0a} from 2022 to 2025. Electrical goods fell by {pch:ELECCHINA@2022-01..2025-01|pct0a}. Vehicles and their parts fell by {pch:VEHCHINA@2022-01..2025-01|pct0a}, and make up more than three-fifths of everything that was lost (calculated).",
+      "What Chinese drivers wanted had changed. They wanted electric cars, with a good screen, at a lower price, and there were dozens of local firms glad to oblige. German firms had spent a century getting very good at the petrol engine. New cars worth €{v:CARSTOCHINA@2022-01|num1} billion went to China in 2022, and €{v:CARSTOCHINA@2025-01|num1} billion in 2025."
+     ],
+     "chart": {
+      "title": "Three things Germany sells to China",
+      "from": "2015-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "VEHCHINA",
+        "name": "Vehicles and parts, € billion a year",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "MACHCHINA",
+        "name": "Machinery, € billion a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "ELECCHINA",
+        "name": "Electrical goods, € billion a year",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-01",
+        "label": "Sales peak"
+       }
+      ],
+      "caption": "In 2022 orange was well above the others. By 2025 it was well below. The other two have drooped, not dropped.",
+      "link": [
+       "#de-external?s=cars",
+       "Germany trade: cars"
+      ]
+     }
+    },
+    {
+     "title": "The fee",
+     "body": [
+      "To make cars in China, foreign firms had to do it in partnership with a Chinese one. Everybody knew what the partner was there to learn. The German firms looked at the size of the market and signed. For decades it paid them handsomely.",
+      "It would be neat to say they sold the rope. The evidence is less neat. Researchers find that the partners did pick up quality from the foreign firms, but that this was a modest part of how Chinese cars got better. Suppliers, engineers who changed jobs, public money and a very large home market did the rest. China might well have got there without them, if perhaps more slowly."
+     ],
+     "quote": "If you sell somebody the machines, you should expect one day to meet what they make with them."
+    },
+    {
+     "title": "What it does and does not mean",
+     "body": [
+      "Keep it in proportion. Germany sold €{v:TOWORLD@2025-01|num0} billion of goods abroad in 2025, and €{v:TOUSA@2025-01|num0} billion of it to the United States. China is one customer among many. Many German cars sold in China are built there and never appeared in these figures, so exports alone miss part of both the good years and the bad ones.",
+      "Buying more than you sell to one country isn't a loss either. The batteries and parts that come in make things here cheaper to build. The question under all this is whether Germany finds the next thing that others can't yet make. That is how it had got the machines and the cars in the first place."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Market access has a price",
+     "body": "China long asked foreign firms to share what they knew in return for being allowed in. The authors build a model of this bargain and find large gains for China and losses for the countries whose firms invested there. That is a result from a model, not a count.",
+     "cite": "Holmes, McGrattan and Prescott (2015), *Quid Pro Quo: Technology Capital Transfers for Market Access in China*, Review of Economic Studies."
+    },
+    {
+     "title": "The partners learned something, but not everything",
+     "body": "Chinese carmakers with a foreign partner came to share its strengths. The tie explains about 8% of how much their cars improved from 2001 to 2014 compared with other Chinese makes. Workers changing jobs and shared suppliers passed on know-how too.",
+     "cite": "Bai, Barwick, Cao and Li (2025), *Quid Pro Quo, Knowledge Spillovers, and Industrial Quality Upgrading: Evidence from the Chinese Auto Industry*, American Economic Review."
+    },
+    {
+     "title": "Germany was not America",
+     "body": "Trade with China and eastern Europe cost jobs in German areas that competed with imports and added more in areas that exported. The gain came almost wholly from eastern Europe. China was less of a job machine for Germany than it looked, even in the good years.",
+     "cite": "Dauth, Findeisen and Suedekum (2014), *The Rise of the East and the Far East: German Labor Markets and Trade Integration*, Journal of the European Economic Association."
+    }
+   ],
+   "sources": "Trade figures are customs figures from Eurostat, in euros of the day, by calendar year. China does not include Hong Kong. Purchases in 2022 include an unusually large amount of organic chemicals, about €16 billion against two or three in other years, which makes that year look higher. New cars are counted without parts; vehicles and parts is the whole customs chapter. Shares and gaps are calculated here."
+  },
+  {
+   "kind": "case",
+   "id": "savers-both-ways",
+   "tab": "de-banking",
+   "kicker": "Germany · Banking",
+   "title": "For eight years German banks were too kind to savers. Then rates rose and it was the other way round",
+   "dek": "Germans keep nearly two trillion euros in accounts they can empty at any time. For eight years banks lost a little on that money even though they paid nothing on it. When interest rates jumped in 2022 they went on paying almost nothing, and it became one of the best businesses in the country. Most of the money had stayed where it was.",
+   "from": "2008-01",
+   "to": "2026-10",
+   "stats": [
+    {
+     "value": "€{v:SIGHT@2026-10|num0} billion",
+     "label": "household savings that can be drawn at any time, October 2026"
+    },
+    {
+     "value": "{v:SIGHTRATE@2026-10|pct1}",
+     "label": "what they earned, when the ECB was paying banks {v:DEPOSIT@2026-10|pct1}"
+    },
+    {
+     "value": "€{max:SAVERSGAP@2022-01..2026-10|num0} billion a year",
+     "label": "the gap between the two on all that money at its widest, in {maxd:SAVERSGAP@2022-01..2026-10} (calculated)"
+    },
+    {
+     "value": "€{v:BANKPROFIT@2025-01|num0} billion",
+     "label": "profit of banks before tax in 2025, against €{v:BANKPROFIT@2021-01|num0} billion in 2021"
+    }
+   ],
+   "sections": [
+    {
+     "title": "A price that does not move",
+     "body": [
+      "The money in an ordinary account belongs to you, and the bank has the use of it. What it pays you for that is a price. Prices usually move when things change. This one has some trouble getting out of its chair.",
+      "In 2008 it was {max:SIGHTRATE@2008-01..2008-12|pct1}. It sank with the rates of the European Central Bank until, around 2016, it arrived at zero. There it stopped, though the central bank's own rate went on down to {min:DEPOSIT@2014-01..2021-12|pct1}."
+     ]
+    },
+    {
+     "title": "The kind years",
+     "body": [
+      "Below zero the banks had a problem. The central bank charged them for spare money. They could have charged their customers, and some did charge the very rich and large firms. For everybody else they swallowed it. People don't understand much about monetary policy but they do understand a savings account that goes down.",
+      "So for eight years the ordinary saver had a better deal than the bank. Measured against the central bank's rate it was worth up to €{min:SAVERSGAP@2014-01..2022-06|num0a} billion a year. Nobody sent a thank-you card. It felt like getting nothing, because it was."
+     ],
+     "chart": {
+      "title": "Two rates, one of them asleep",
+      "from": "2008-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "DEPOSIT",
+        "name": "What the ECB pays banks",
+        "fmt": "pct1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "SIGHTRATE",
+        "name": "What banks pay on money you can draw at any time",
+        "fmt": "pct1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2014-06",
+        "label": "ECB below zero"
+       },
+       {
+        "at": "2022-07",
+        "label": "ECB raises rates"
+       }
+      ],
+      "caption": "The blue line is under the orange one for most of the time from 2009 to 2022. Then it shoots up past it and the orange line hardly notices.",
+      "link": [
+       "#de-banking?s=rates",
+       "Germany banking: rates"
+      ]
+     }
+    },
+    {
+     "title": "The other years",
+     "body": [
+      "From July 2022 the central bank raised its rate from below zero to {max:DEPOSIT@2022-07..2024-05|pct0} in just over a year. By October 2023 it was paying banks that much for doing nothing at all. The banks were paying their customers {v:SIGHTRATE@2023-10|pct1}.",
+      "On all that money the gap came to €{max:SAVERSGAP@2022-01..2026-10|num0} billion a year at its widest. Banks didn't put it all in the central bank, so this isn't what they earned. It shows what the customers' patience was worth. What banks earned from interest in total went from €{v:BANKINTEREST@2021-01|num0} billion in 2021 to €{v:BANKINTEREST@2023-01|num0} billion in 2023, and their profit went from €{v:BANKPROFIT@2021-01|num0} billion to €{v:BANKPROFIT@2023-01|num0} billion."
+     ],
+     "quote": "The bank's best product was the customer's intention to look into it at the weekend.",
+     "chart": {
+      "title": "Who was doing whom a favour",
+      "from": "2008-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "SAVERSGAP",
+        "name": "ECB rate less the rate paid, on all easy savings, € billion a year (calculated)",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2014-06",
+        "label": "ECB below zero"
+       },
+       {
+        "at": "2022-07",
+        "label": "ECB raises rates"
+       }
+      ],
+      "caption": "Below the line the savers had the better of it, above it the banks. All the years below it add up to less than the first two above it.",
+      "link": [
+       "#de-banking?s=deposits",
+       "Germany banking: deposits"
+      ]
+     }
+    },
+    {
+     "title": "Some people did move",
+     "body": [
+      "It would be unfair to say that nobody noticed. Savings locked in for a fixed time went from €{v:FIXED@2022-06|num0} billion in June 2022 to €{v:FIXED@2024-06|num0} billion two years later. Banks were paying {max:FIXEDRATE@2022-01..2024-12|pct1} on new ones at the best moment.",
+      "The lesson is odd. The banks did pay up, but only to customers who asked. The price of money was not one price. It was a low one for those who stayed put and a fair one for those who filled in a form."
+     ],
+     "chart": {
+      "title": "The money that got up",
+      "from": "2015-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "SIGHT",
+        "name": "Can be drawn at any time, € billion",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "FIXED",
+        "name": "Locked in for a time, € billion",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-07",
+        "label": "ECB raises rates"
+       }
+      ],
+      "caption": "Green more than doubles after 2022. Blue dips for the first time in years, then starts climbing again. Most of the money never left.",
+      "link": [
+       "#de-banking?s=deposits",
+       "Germany banking: deposits"
+      ]
+     }
+    },
+    {
+     "title": "The case for the banks",
+     "body": [
+      "The banks have a fair answer. They had made ten-year home loans at one per cent, and were stuck with them when rates rose. A bank that had paid savers the full rate at once would have lost money on every old mortgage. Germany also has {v:BANKCOUNT@2025-01|num0} banks, most of them small, owned by towns or by their own members, and their profits go into reserves and not to a man with a yacht. Many years were thin: in 2019 all of them together made €{v:BANKPROFIT@2019-01|num0} billion.",
+      "And a customer can always leave. That is true, and in a way it is the whole point. When a price stays put while everything round it moves, somebody is gaining, and it may be you or may be them. In the eight years it was the savers, and they complained. When it was the banks, most of them never rang."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Banks use the fact that we stay put",
+     "body": "When the central bank raises rates, banks raise what they pay on deposits by less, and more so where there are few rivals. Some money leaves and goes to something better paid. The work is about America, but the pattern on this page is the same.",
+     "cite": "Drechsler, Savov and Schnabl (2017), *The Deposits Channel of Monetary Policy*, Quarterly Journal of Economics."
+    },
+    {
+     "title": "Low rates squeeze banks slowly",
+     "body": "Across more than 3,000 banks in 47 countries, a fall of one point in interest rates cut the margin between lending and deposits by 0.08 points, and by 0.20 when rates were already low. Each further year of low rates took a little more.",
+     "cite": "Claessens, Coleman and Donnelly (2018), *'Low-for-Long' Interest Rates and Banks' Interest Margins and Profitability: Cross-Country Evidence*, Journal of Financial Intermediation."
+    },
+    {
+     "title": "Zero is not a wall for everyone",
+     "body": "Sound banks in the euro area did pass negative rates on to firms with large deposits. Those firms then left less money lying idle and invested more. Families were mostly spared, which is why the wall looked solid from a kitchen table.",
+     "cite": "Altavilla, Burlon, Giannetti and Holton (2022), *Is There a Zero Lower Bound? The Effects of Negative Policy Rates on Banks and Firms*, Journal of Financial Economics."
+    }
+   ],
+   "sources": "Savings, the rates paid on them, bank profits and the number of banks are from the Bundesbank; the ECB's deposit rate is from the European Central Bank. The gap in euros is calculated here: the savings that can be drawn at any time, times the difference between the two rates in that month. It is a yardstick, not a measure of what banks earned. Bank profits cover all banks in Germany by year."
+  },
+  {
+   "kind": "case",
+   "id": "nuclear-exit",
+   "tab": "de-energyflows",
+   "kicker": "Germany · Energy",
+   "title": "Germany shut all its reactors, and its coal power fell by more than half. That still doesn't settle the argument",
+   "dek": "When Germany decided in 2011 to close its nuclear power stations, one side said it would have to burn more coal. The other said that wind and sun would do the job. The last reactor stopped in April 2023. The figures are in, and each side can point at them and say it was right.",
+   "from": "2000-01",
+   "to": "2025-12",
+   "stats": [
+    {
+     "value": "{v:NUCLEAR@2010-01|num0} TWh",
+     "label": "electricity from nuclear power in 2010, the last full year before the decision"
+    },
+    {
+     "value": "{v:NUCLEAR@2024-01|num0}",
+     "label": "the same in 2024"
+    },
+    {
+     "value": "{pch:COAL@2010-01..2025-01|pct0a}",
+     "label": "fall in electricity from coal, 2010 to 2025"
+    },
+    {
+     "value": "{v:WINDSUN@2025-01|num0} TWh",
+     "label": "from wind and sun in 2025, against {v:WINDSUN@2010-01|num0} in 2010"
+    }
+   ],
+   "sections": [
+    {
+     "title": "A decision in a hurry",
+     "body": [
+      "In the autumn of 2010 the German government gave its reactors longer to live. In March 2011 an earthquake and a wave wrecked the plant at Fukushima in Japan. Within days eight German reactors were off, and by the summer parliament had voted to close the rest by the end of 2022. The same chancellor did both.",
+      "It was less sudden than it looks. A quarrel about nuclear power had been going on in Germany since the 1970s, and an earlier government had already set an end date. What Fukushima changed was which side most people were on."
+     ]
+    },
+    {
+     "title": "The first answer: more coal",
+     "body": [
+      "For two years the pessimists were right. Nuclear output fell by {d:NUCLEAR@2010-01..2013-01|num0a} terawatt-hours between 2010 and 2013. Coal rose from {v:COAL@2010-01|num0} to {v:COAL@2013-01|num0}. Wind and sun were growing quickly but they had started from very little.",
+      "Coal was cheap in those years and so was the permit to burn it. A country that had just closed power stations that give off almost no carbon was making up part of the gap with brown coal, the dirtiest fuel there is. This didn't escape the neighbours."
+     ],
+     "chart": {
+      "title": "Three ways to make electricity",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "COAL",
+        "name": "Coal, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "NUCLEAR",
+        "name": "Nuclear, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "WINDSUN",
+        "name": "Wind and sun, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2011-01",
+        "label": "The decision"
+       },
+       {
+        "at": "2023-01",
+        "label": "Last reactor stops"
+       }
+      ],
+      "caption": "Look at red after 2011: it goes up for two years before it goes down. Green passes blue in 2015. It first passes red in 2020, falls back when gas got dear, and has been above it since 2023.",
+      "link": [
+       "#de-energyflows",
+       "Germany energy flows"
+      ]
+     }
+    },
+    {
+     "title": "The second answer: much less",
+     "body": [
+      "Then the optimists were. Burning coal in Europe needs a permit, and from 2018 permits got dear. Wind and sun went on being built. By 2025 coal made {v:COAL@2025-01|num0} terawatt-hours, less than half of what it had made in 2010.",
+      "Do the sum from 2010 to 2025. Nuclear is down by {d:NUCLEAR@2010-01..2025-01|num0a} terawatt-hours and coal by {d:COAL@2010-01..2025-01|num0a}. Wind and sun are up by {d:WINDSUN@2010-01..2025-01|num0a}. That doesn't add up, and it isn't meant to. Germany makes {pch:POWERALL@2010-01..2025-01|pct0a} less electricity altogether. It uses less, and since 2023 it has bought more from its neighbours than it sold them. It used to be the other way round."
+     ],
+     "chart": {
+      "title": "Making less of it",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "POWERALL",
+        "name": "All electricity made in Germany, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "GASPOWER",
+        "name": "Made from gas, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2011-01",
+        "label": "The decision"
+       },
+       {
+        "at": "2023-01",
+        "label": "Last reactor stops"
+       }
+      ],
+      "caption": "The blue line has lost about a sixth since 2010. The orange one has hardly changed. Gas did not replace the reactors; wind, sun, lower use and the neighbours did.",
+      "link": [
+       "#de-energyflows",
+       "Germany energy flows"
+      ]
+     }
+    },
+    {
+     "title": "The question the chart can not answer",
+     "body": [
+      "Coal fell although the reactors closed. That is a fact. It doesn't mean that closing them cost nothing. The reactors made {v:NUCLEAR@2010-01|num0} terawatt-hours in 2010, and in 2025 coal made {v:COAL@2025-01|num0}. Had they gone on running, the new wind and sun could have pushed out coal instead, and on paper there was enough to push out all of it (calculated). In practice some coal would have been kept for dark, still days.",
+      "To know what a decision did you have to compare what happened with what would have happened, and nobody has a chart of that. People have worked it out as well as they can. One careful study of the first years found that coal and imports filled most of the gap, and that the largest cost was dirtier air and the deaths that come from it, spread thinly over a great many people who never knew."
+     ],
+     "quote": "A thing can go well and still have gone worse than it might."
+    },
+    {
+     "title": "What the other side says",
+     "body": [
+      "Those who wanted the reactors shut have a case too. The plants were old and would have needed money spent on them. Nobody has yet found a place in Germany to bury the waste. An accident is very unlikely and would be very bad, and it isn't foolish for a crowded country to dislike that kind of bet. Some also argue that wind and sun would never have been built so fast if there had been reactors to lean on. That can't be proved either way.",
+      "What can be said is that order matters. A country that wants to be rid of both coal and nuclear power has to choose which goes first. Germany chose the one with the rare, frightening risk ahead of the one with the constant, quiet one. Most people would do the same with their own fears. It is worth knowing that it has a price."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Counting what the exit cost",
+     "body": "The authors use hourly records from power stations to work out what would have run otherwise. In the years after 2011 the lost nuclear power was replaced mainly by coal and imports. They put the cost at three to eight billion euros a year, most of it from deaths linked to dirtier air.",
+     "cite": "Jarvis, Deschenes and Jha (2022), *The Private and External Costs of Germany's Nuclear Phase-Out*, Journal of the European Economic Association."
+    },
+    {
+     "title": "A disaster far away changed minds at home",
+     "body": "After Fukushima people in Germany worried more about the environment and support for the Greens rose across the country. In Switzerland and Britain it rose only among those living close to a reactor.",
+     "cite": "Goebel, Krekel, Tiefenbach and Ziebarth (2015), *How Natural Disasters Can Affect Environmental Concerns, Risk Aversion, and Even Politics: Evidence from Fukushima and Three European Countries*, Journal of Population Economics."
+    },
+    {
+     "title": "Wind and sun make power cheaper, and the bill dearer",
+     "body": "When it is windy or sunny, the dearest power stations aren't needed and the wholesale price falls. The authors measure this for Germany. Households paid for the building of it through a charge on their bills, from which much heavy industry was excused.",
+     "cite": "Cludius, Hermann, Matthes and Graichen (2014), *The Merit Order Effect of Wind and Photovoltaic Electricity Generation in Germany 2008–2016: Estimation and Distributional Implications*, Energy Economics."
+    }
+   ],
+   "sources": "Electricity by source is from Eurostat, by calendar year, and counts what the power stations made before their own use. Coal is brown and hard coal together, and wind and sun are added up here. The sum in section 4 sets the reactors' output of 2010 against the coal power of 2025; it supposes that the reactors would have been kept in repair and that everything else had happened as it did. Small amounts from oil, water, waste and plants are not drawn. The dates are from the record of parliament and the plant operators."
+  },
+  {
+   "kind": "case",
+   "id": "births-and-deaths",
+   "tab": "de-demographics",
+   "kicker": "Germany · Demographics",
+   "title": "More people have died in Germany than were born there in every year since 1972. Its population has grown all the same",
+   "dek": "Fifty years of more funerals than christenings ought to leave a country with a lot of empty chairs. Germany has more people than it had at the start of the century. They came from somewhere else. That solved one problem and left another one, which is about work and not about numbers.",
+   "from": "2000-01",
+   "to": "2026-01",
+   "stats": [
+    {
+     "value": "{v:NATURALSUM@2025-01|num1a} million",
+     "label": "more deaths than births from 2000 to 2025, added up (calculated)"
+    },
+    {
+     "value": "{d:PEOPLE@2000-01..2026-01|num1} million",
+     "label": "rise in the number of people over the same years"
+    },
+    {
+     "value": "{v:OLDSHARE@2025-01|pct1}",
+     "label": "of people are 65 or over, against {v:OLDSHARE@2000-01|pct1} in 2000"
+    },
+    {
+     "value": "{v:WORKRATE@2025-01|pct1}",
+     "label": "of those aged 20 to 64 have a job, against {v:WORKRATE@2000-01|pct1} in 2000"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The gap",
+     "body": [
+      "In 2000 there were {v:BIRTHS@2000-01|num0} thousand births in Germany and {v:DEATHS@2000-01|num0} thousand deaths. In 2025 there were {v:BIRTHS@2025-01|num0} thousand births and {v:DEATHS@2025-01|num0} thousand deaths. Add up all the years between and the country is {v:NATURALSUM@2025-01|num1a} million people short.",
+      "None of this is a surprise. Women in Germany have had fewer than two children each, on average, since about 1970. The deaths come later, because the large generation born between the wars and after had to grow old first. A birth rate is a letter that takes seventy years to arrive."
+     ],
+     "chart": {
+      "title": "Births and deaths",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "DEATHS",
+        "name": "Deaths, thousands a year",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "BIRTHS",
+        "name": "Births, thousands a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2016-01",
+        "label": "Births pick up"
+       },
+       {
+        "at": "2020-01",
+        "label": "Pandemic"
+       }
+      ],
+      "caption": "The space between the lines is the yearly loss. It narrowed a little when births rose in the 2010s, and has been wide since 2021.",
+      "link": [
+       "#de-demographics?s=age",
+       "Germany demographics: age and births"
+      ]
+     }
+    },
+    {
+     "title": "The people who came",
+     "body": [
+      "And yet there were {v:PEOPLE@2000-01|num1} million people in Germany at the start of 2000 and {v:PEOPLE@2026-01|num1} million at the start of 2026. The gap was filled, and a bit more, by people who moved there.",
+      "They came for different reasons and at different times. After 2011 it was mostly Europeans looking for work, when Spain and Poland had less of it. In 2015 it was people escaping the war in Syria, and in 2022 people escaping the one in Ukraine. Some went home again."
+     ],
+     "chart": {
+      "title": "Fewer by nature, more in fact",
+      "from": "2000-01",
+      "to": "2026-01",
+      "series": [
+       {
+        "id": "PEOPLE",
+        "name": "People living in Germany, millions",
+        "fmt": "num1",
+        "color": "var(--color-ok)"
+       },
+       {
+        "id": "NATURALSUM",
+        "name": "Births less deaths since 2000, added up, millions (calculated)",
+        "fmt": "num1",
+        "color": "var(--color-accent)",
+        "right": true
+       }
+      ],
+      "notes": [
+       {
+        "at": "2011-01",
+        "label": "Census recount"
+       },
+       {
+        "at": "2015-01",
+        "label": "Refugees from Syria"
+       },
+       {
+        "at": "2022-01",
+        "label": "Refugees from Ukraine"
+       }
+      ],
+      "caption": "Orange only ever goes down. Green goes its own way, driven by arrivals. The drop in 2011 isn't people leaving: a census found that there had been over a million fewer than everybody thought.",
+      "link": [
+       "#de-demographics?s=population",
+       "Germany demographics: population"
+      ]
+     }
+    },
+    {
+     "title": "What moving can and can not do",
+     "body": [
+      "Newcomers are younger than the people they join, on the whole. The median age rose from {v:MEDAGE@2000-01|num1} to {v:MEDAGE@2019-01|num1} between 2000 and 2019, and then stopped. In 2025 it was {v:MEDAGE@2025-01|num1}.",
+      "But they get older at the same speed as everyone else, and the wave they are set against is very large. The people born around 1964, the biggest year on record, are reaching pension age now. The share aged 65 or over has gone from {v:OLDSHARE@2000-01|pct1} to {v:OLDSHARE@2025-01|pct1} and will go on rising. Arrivals bend that line. They don't turn it round."
+     ]
+    },
+    {
+     "title": "The number that moved more",
+     "body": [
+      "There is something else, and it gets less attention. In 2000 about {v:WORKRATE@2000-01|pct0} of people between 20 and 64 had a job. In 2025 it was {v:WORKRATE@2025-01|pct0}. Many of them were women and people in their early sixties, who a generation before would not have been counted in or would have been sent home with a clock.",
+      "So Germany got older and at the same time had more people at work: {v:ALLJOBS@2000-01|num1} million in early 2000 and {v:ALLJOBS@2026-07|num1} million in the summer of 2026. For a pension system that is what counts."
+     ],
+     "quote": "Pensions are not paid by the young. They are paid by whoever is at work.",
+     "chart": {
+      "title": "Older, and busier",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "WORKRATE",
+        "name": "People aged 20 to 64 in work",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "OLDSHARE",
+        "name": "Aged 65 or over, share of everybody",
+        "fmt": "pct0",
+        "color": "var(--color-accent)",
+        "right": true
+       }
+      ],
+      "notes": [
+       {
+        "at": "2005-01",
+        "label": "Labour reforms"
+       },
+       {
+        "at": "2020-01",
+        "label": "Pandemic"
+       }
+      ],
+      "caption": "Both lines have climbed for most of the century. The blue one has been flat since 2023 while the orange one goes on, which is why the question has come back.",
+      "link": [
+       "#de-demographics?s=income",
+       "Germany demographics: income and work"
+      ]
+     }
+    },
+    {
+     "title": "What is left to try",
+     "body": [
+      "That trick can't be done twice at the same size. At over eighty per cent there aren't so many people left to bring in, though many women work shorter hours than they say they would like. The other ways are to work until later, to pay more in, to pay less out, to welcome more people, or to get more done in an hour. Each has somebody who would rather it were one of the others.",
+      "How many newcomers a country should have is a question about what its people want, and no chart answers it. The chart does say what goes with each choice. Without the arrivals since 2000 there would be several million fewer people here, and fewer hands on the wards. With them there are schools and flats to be found. Either way there is work to do, and it is better to know which work."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "When a career and a family fit together",
+     "body": "It used to be that where more women worked, fewer children were born. Across rich countries this has turned round. The authors argue that what matters most now is whether a job and children can be combined: childcare, fathers who share, fair customs and flexible work.",
+     "cite": "Doepke, Hannusch, Kindermann and Tertilt (2023), *The Economics of Fertility: A New Era*, Handbook of the Economics of the Family."
+    },
+    {
+     "title": "Money can shift births a little",
+     "body": "In 2007 Germany tied parental pay to what a mother had earned. The author finds more births among better-paid and better-educated women over the next five years, compared with others. It narrowed a gap. It did not bring the birth rate back to two.",
+     "cite": "Raute (2019), *Can Financial Incentives Reduce the Baby Gap? Evidence from a Reform in Maternity Leave Benefits*, Journal of Public Economics."
+    },
+    {
+     "title": "Refugees and other migrants start in different places",
+     "body": "Refugees find work more slowly than people who moved for a job. The gap narrows over ten or twenty years, more in having a job than in pay. The authors say that help in the first years matters most.",
+     "cite": "Brell, Dustmann and Preston (2020), *The Labor Market Integration of Refugee Migrants in High-Income Countries*, Journal of Economic Perspectives."
+    }
+   ],
+   "sources": "Population, births, deaths, ages and employment are from Eurostat. The running total of births less deaths is calculated here from 2000. The line for people in Germany has breaks, the largest in 2011, when a census corrected the count downwards. The figure for work covers people aged 20 to 64. That deaths have been above births in every year since 1972 is from the Federal Statistical Office; our own figures begin in 2000."
+  },
+  {
+   "kind": "case",
+   "id": "east-catching-up",
+   "tab": "de-states",
+   "kicker": "Germany · States",
+   "title": "Eastern Germany lost a ninth of its people and hardly any jobs. That is how it caught up",
+   "dek": "In 2000, ten years after reunification, output per person in the east of Germany was about three-fifths of what it was in the west. Now it is over seven-tenths. You can put that down to people leaving, or to each worker making more. The figures are the same, and both sums are right.",
+   "from": "2000-01",
+   "to": "2024-12",
+   "stats": [
+    {
+     "value": "{v:HEADRATIO@2000-01|pct0} to {v:HEADRATIO@2024-01|pct0}",
+     "label": "GDP per person in the east as a share of the west, 2000 and 2024 (calculated)"
+    },
+    {
+     "value": "{d:GDPEAST@2000-01..2024-01|num0}% and {d:GDPWEST@2000-01..2024-01|num0}%",
+     "label": "growth of the whole economy in the east and in the west over those years"
+    },
+    {
+     "value": "−{pch:POPEAST@2000-01..2024-01|pct0a} and −1%",
+     "label": "people and jobs in the east, change from 2000 to 2024"
+    },
+    {
+     "value": "70% to 83%",
+     "label": "output per worker in the east as a share of the west, 2000 and 2024 (calculated)"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The promise",
+     "body": [
+      "In 1990 the chancellor, Helmut Kohl, told the east that it would soon be a land of flowering landscapes. The money that followed was real. Well over a trillion euros went into roads, telephones, town centres, pensions and works that might or might not reopen.",
+      "So did the shock. Thousands of state firms were sold or shut in four years by one agency. Whole towns had worked for one of them. People who were fifty in 1990 often never had a proper job again, and it wasn't through any fault of theirs."
+     ]
+    },
+    {
+     "title": "The good news",
+     "body": [
+      "Some of the promise came, slowly. In 2004 unemployment in the east was {v:JOBLESSEAST@2004-01|pct1}, more than twice the rate in the west. In 2025 it was {v:JOBLESSEAST@2025-01|pct1}, and in the west {v:JOBLESSWEST@2025-01|pct1}. That is a gap you could miss.",
+      "Income after taxes and benefits is closer than output: {v:INCRATIO@2023-01|pct0} of the western level per person in 2023, up from {v:INCRATIO@2012-01|pct0} in 2012. Rents are lower too. For most people, most days, the difference is a good deal smaller than the one between their grandparents."
+     ],
+     "chart": {
+      "title": "Looking for work",
+      "from": "2000-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "JOBLESSEAST",
+        "name": "Unemployment in the east",
+        "fmt": "pct0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "JOBLESSWEST",
+        "name": "Unemployment in the west",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2004-01",
+        "label": "The worst year"
+       }
+      ],
+      "caption": "In the early 2000s the lines are more than ten points apart. Now they are less than one.",
+      "link": [
+       "#de-states?s=eastwest",
+       "Germany states: east and west"
+      ]
+     }
+    },
+    {
+     "title": "The fraction, read from below",
+     "body": [
+      "Output per person is one number divided by another. The top is everything the east makes. The bottom is everyone who lives there. When the result goes up, it is natural to look at the top.",
+      "The top seems to have done nothing special. From 2000 to 2024 the whole economy of the east grew by {d:GDPEAST@2000-01..2024-01|num0}%, in the euros of the day. The west grew by {d:GDPWEST@2000-01..2024-01|num0}%. That is almost the same. But the east lost {pch:POPEAST@2000-01..2024-01|pct0a} of its people while the west gained {pch:POPWEST@2000-01..2024-01|pct0a}. On this reading nearly all of the catching up was done by people leaving."
+     ],
+     "quote": "A cake that grows at the same speed as next door's gives bigger slices when people leave the table.",
+     "chart": {
+      "title": "Same growth, fewer people",
+      "from": "2000-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "GDPEAST",
+        "name": "GDP, east",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "GDPWEST",
+        "name": "GDP, west",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "POPEAST",
+        "name": "People, east",
+        "fmt": "num0",
+        "color": "var(--color-bad)"
+       },
+       {
+        "id": "POPWEST",
+        "name": "People, west",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2011-01",
+        "label": "Census recount"
+       }
+      ],
+      "caption": "All four start at 100. The two upper lines can hardly be told apart. The two lower ones part from the first year.",
+      "link": [
+       "#de-states?s=eastwest",
+       "Germany states: east and west"
+      ]
+     }
+    },
+    {
+     "title": "The same fraction, read from above",
+     "body": [
+      "There is something wrong with that, or at least unfinished. When people go they take their work with them, and a place with fewer people should make less. The east didn't.",
+      "The reason is in the jobs. About 6.0 million people worked in the eastern states in 2000, and about 6.0 million in 2024. The west went from 32.3 million to 37.8 million. So the west needed five and a half million more workers to get the same growth. Output for each worker went up by 106% in the east and by 72% in the west (calculated).",
+      "Seen this way, all of the catching up came from what each worker makes. In 2000 that was 70% of the western level, and in 2024 it was 83%. Divide by hours and the east began lower and gained more, since people there used to work longer for it."
+     ],
+     "chart": {
+      "kind": "bars",
+      "title": "The east as a share of the west, measured three ways, %",
+      "from": "2000-01",
+      "to": "2023-12",
+      "cats": [
+       "Per person",
+       "Per worker",
+       "Per hour"
+      ],
+      "series": [
+       {
+        "name": "2000",
+        "color": "var(--color-cool)",
+        "fmt": "pct0",
+        "values": [
+         60.5,
+         69.8,
+         63.6
+        ]
+       },
+       {
+        "name": "2023",
+        "color": "var(--color-accent)",
+        "fmt": "pct0",
+        "values": [
+         71.2,
+         83.1,
+         80.9
+        ]
+       }
+      ],
+      "src": "Eurostat regional accounts, east without Berlin (calculated)",
+      "caption": "All three have risen. The gap in what a worker makes is now much smaller than the gap per person, because the east has fewer jobs for every hundred people.",
+      "link": [
+       "#de-states?s=eastwest",
+       "Germany states: east and west"
+      ]
+     }
+    },
+    {
+     "title": "How both can be true",
+     "body": [
+      "The people who went were mostly young, and more of them were women. The jobs were in Stuttgart and Munich. Those who stayed had been short of work, and in time there was work for nearly all of them. That is why {v:PEOPLEEAST@2025-01|num1} million people can fill as many jobs as {v:PEOPLEEAST@2000-01|num1} million did, and why unemployment fell so far.",
+      "Some of the rise is less than it looks. The figures are in euros of the day, so when a teacher in Leipzig gets the pay of a teacher in Cologne, output per worker goes up although the lesson is the same. And no average shows the village with a school that closed and a doctor who retired. Since about 2012 more people have moved in than out, but the children who would have been born there grew up somewhere else."
+     ],
+     "chart": {
+      "title": "The number that everyone quotes",
+      "from": "2000-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "HEADRATIO",
+        "name": "GDP per person in the east, share of the west (calculated)",
+        "fmt": "pct0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2012-01",
+        "label": "More arrive than leave"
+       }
+      ],
+      "caption": "It climbs quickly until about 2010, while people were leaving and the jobless were finding work, and slowly since.",
+      "link": [
+       "#de-states?s=eastwest",
+       "Germany states: east and west"
+      ]
+     }
+    },
+    {
+     "title": "Will it close?",
+     "body": [
+      "The case for hope is that new factories for chips and batteries have gone to Saxony and Brandenburg, land is cheap, and Leipzig and Dresden are places that people now move to. The case for patience is that few big companies have their head office in the east, so the best paid work is done elsewhere. There is also a new limit. In 2024 there were about 48 jobs for every 100 people in the east, against 56 in the west, partly because the east is older. With unemployment at {v:JOBLESSEAST@2025-01|pct1} there are few left to call on.",
+      "It is also fair to ask whether the average of the west is the right thing to measure by. It contains Hamburg and Munich, and much of the western countryside would fall short of it too.",
+      "A critic can say that the east caught up by emptying out, and a friend that it caught up by getting better at its work. They are using the same numbers and dividing by different ones. When two people disagree about an average, it helps to ask first what each of them put underneath."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "They said that it would be slow",
+     "body": "Writing in 1991, the authors found that poorer regions of America and Europe close about 2% of the gap to richer ones each year. They applied it to eastern Germany and called the result not very encouraging. Since 2000 the gap has closed a little more slowly even than that.",
+     "cite": "Barro and Sala-i-Martin (1991), *Convergence across States and Regions*, Brookings Papers on Economic Activity."
+    },
+    {
+     "title": "Fast at first, then stuck",
+     "body": "After the first collapse output per person in the east rose quickly to about two-thirds of the western level by the middle of the 1990s, and then nearly stopped. The authors add up workers, machines and efficiency over the first ten years to see where it came from.",
+     "cite": "Burda and Hunt (2001), *From Reunification to Economic Integration: Productivity and the Labor Market in Eastern Germany*, Brookings Papers on Economic Activity."
+    },
+    {
+     "title": "Staying put has a cost that is hard to see",
+     "body": "The authors compare pay in both parts of the country, firm by firm. People don't move freely between regions even for much better wages. That shelters weak firms from having to compete for workers, and it holds down what the whole region produces.",
+     "cite": "Heise and Porzio (2022), *Labor Misallocation across Firms and Regions*, NBER Working Paper 30298."
+    }
+   ],
+   "sources": "Everything in figures is from Eurostat's regional accounts and labour force survey. East means the five eastern states without Berlin, and west the ten western ones; the totals, shares and lines set to 100 are calculated here. Jobs are counted where the work is done, so people who live in the east and travel to Berlin or the west are not in the eastern figure. Output per worker is GDP divided by all people in work, and per hour by the hours they worked, which are published up to 2023. GDP is in the euros of each year and not corrected for prices, which are lower in the east. The census of 2011 corrected the population downwards in both parts, by about 2%, which accounts for some of the step in that year. Income by region begins in 2012."
+  },
+  {
+   "kind": "case",
+   "id": "forecast-horizon",
+   "tab": "de-economy",
+   "kicker": "Germany · Economy",
+   "title": "Six months before a year begins, a guess that never changes has beaten the Bundesbank's forecast of growth",
+   "dek": "Twice a year the Bundesbank says how fast the German economy will grow. Suppose a rival with no staff and no model wrote down the same number every time: one and a half per cent. Over more than twenty years the rival would have lost to the forecasts made in December and beaten the ones made in June. The reason is more interesting than the score.",
+   "from": "2002-01",
+   "to": "2027-06",
+   "stats": [
+    {
+     "value": "{s:FCDECMISS|pp1a}",
+     "label": "average miss of the growth forecast made in the December before"
+    },
+    {
+     "value": "{s:FCJUNMISS|pp1a}",
+     "label": "average miss of the one made in the June before"
+    },
+    {
+     "value": "{s:FCJUNFLAT|pp1a}",
+     "label": "average miss of saying 1.5% every year, over the same years"
+    },
+    {
+     "value": "{s:FCJUNWON|num0} of {s:FCJUNALL|num0}",
+     "label": "years in which the June forecast was closer than the fixed guess"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The rival",
+     "body": [
+      "It is easy to laugh at a forecast that went wrong. It is also unfair, because everybody's went wrong. A better question is whether the forecast knew anything. To answer that you need somebody to beat, and the cheapest opponent is a person who doesn't look out of the window at all.",
+      "So here is the contest. In one corner is the Bundesbank, with its models, its surveys and its experts. In the other is a card on which somebody has written *one and a half per cent*. Both are asked what growth will be next year. The card gives the same answer in a boom, a bust and a pandemic."
+     ]
+    },
+    {
+     "title": "December goes to the experts",
+     "body": [
+      "The forecast published each December, a few weeks before the year begins, has been off by {s:FCDECMISS|num1} points on average since 2001. The card, for the same years, was off by {s:FCDECFLAT|num1}. The experts were closer in {s:FCDECWON|num0} years out of {s:FCDECALL|num0}.",
+      "They earned it, too. In December 2008 they said that output would fall in 2009, by {v:FCDEC@2009-01|pct1a}. It fell by {v:GREW@2009-01|pct1a}, so the size was badly wrong, but the direction was right and the card would have gone on smiling. In December 2022 they saw a small fall coming and got one. They missed the falls of 2002, 2003 and 2020."
+     ],
+     "chart": {
+      "title": "What December said, and what happened",
+      "from": "2002-01",
+      "to": "2026-06",
+      "series": [
+       {
+        "id": "GREW",
+        "name": "Growth as it turned out",
+        "fmt": "pct1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "FCDEC",
+        "name": "Forecast made in the December before",
+        "fmt": "pct1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2009-01",
+        "label": "Financial crisis"
+       },
+       {
+        "at": "2020-01",
+        "label": "Pandemic"
+       }
+      ],
+      "caption": "The orange line bends the same way as the blue one in most years, only less. A forecaster who isn't sure should do exactly that.",
+      "link": [
+       "#de-economy?s=fc",
+       "Germany economy: Bundesbank forecasts"
+      ]
+     }
+    },
+    {
+     "title": "June goes to the card",
+     "body": [
+      "Now ask six months earlier. The forecast for the next year that comes out in June has been off by {s:FCJUNMISS|num1} points on average, and the card by {s:FCJUNFLAT|num1}. The experts were closer in only {s:FCJUNWON|num0} years of {s:FCJUNALL|num0}.",
+      "Perhaps one and a half was a lucky pick. Try others. A card that says one per cent every year misses by {s:FCJUNFLAT1|num1} points, and a card that says two misses by {s:FCJUNFLAT2|num1}. Perhaps the crises spoiled it. Leave out 2009, 2010, 2020 and 2021, and the June forecast misses by {s:FCJUNCALM|num1} against {s:FCJUNCALMFLAT|num1} for the card. The card wins by more in the quiet years. The margin is small, and over {s:FCJUNALL|num0} years it could be luck. But an expert forecast ought to win clearly, and in June it doesn't."
+     ],
+     "chart": {
+      "title": "What June said, and what happened",
+      "from": "2003-01",
+      "to": "2027-06",
+      "series": [
+       {
+        "id": "GREW",
+        "name": "Growth as it turned out",
+        "fmt": "pct1",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "FCJUN",
+        "name": "Forecast made in the June before",
+        "fmt": "pct1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2010-01",
+        "label": "Said fall, got boom"
+       }
+      ],
+      "caption": "The one fall that a June forecast ever announced was for 2010, and that year the economy grew by {v:GREW@2010-01|pct1}. The falls that came were not announced.",
+      "link": [
+       "#de-economy?s=fc",
+       "Germany economy: Bundesbank forecasts"
+      ]
+     },
+     "quote": "A forecast doesn't fade evenly with distance. It works, and then quite soon it doesn't."
+    },
+    {
+     "title": "Where the knowledge comes from",
+     "body": [
+      "Six months can't make experts forget their trade. What changes is how much of the answer already exists. A year's growth compares the average of its four quarters with the average of the four before. If output climbed all through the autumn, the next year starts high up the hill, and its average will be above the last one's even if nothing grows at all.",
+      "In December most of that starting height can be measured. In June it can't, because the autumn hasn't happened. A good part of what looks like seeing the future in December is a careful measurement of the recent past. That is no insult. It is most of what can be known."
+     ],
+     "chart": {
+      "title": "One year, seen from closer and closer",
+      "from": "2007-06",
+      "to": "2009-12",
+      "series": [
+       {
+        "id": "FOR2009",
+        "name": "Growth forecast for 2009, by the month it was made",
+        "fmt": "pct1",
+        "color": "var(--color-bad)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2008-12",
+        "label": "Three months after Lehman"
+       }
+      ],
+      "caption": "For a year the number barely moves. Between June 2008 and June 2009 it falls by {d:FOR2009@2008-06..2009-06|num1a} points. By then the worst had happened, and it was even a little too gloomy.",
+      "link": [
+       "#de-economy?s=fc",
+       "Germany economy: Bundesbank forecasts"
+      ]
+     }
+    },
+    {
+     "title": "What the forecasters would say",
+     "body": [
+      "They'd say that the card is a cheat. It can't tell you why, and a central bank has to know why. A forecast is a story in which wages, exports and prices have to fit together. When it turns out wrong you can go back and find which part broke. When the card turns out wrong there is nothing to find.",
+      "They'd also say that the card has been lucky in its times. German growth since 2019 has been nearer to nothing than to one and a half per cent, and if that goes on the card will start to lose. Somebody will then have to change the number on it, and on that day it becomes a forecast. The outcomes used here have been revised as well, though judging each forecast by the figure known a year or so later gives the same winner both times."
+     ]
+    },
+    {
+     "title": "How to read the next one",
+     "body": [
+      "None of this says that forecasts are worthless. It says that they have a range, as a lamp does. For growth in a rich country the lamp reaches about a year. Beyond that the honest forecast is the average, and the honest part of the publication is how wide the misses have been.",
+      "In June 2026 the Bundesbank said that Germany would grow by {v:FCJUN@2027-01|pct1} in 2027. The usual miss at that distance is more than twice as large as the number itself. Read that way it says that growth will probably be low, and that a fall or a fair year would both be ordinary."
+     ]
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Growth can be forecast about a year ahead, and hardly beyond",
+     "body": "The authors study monthly forecasts of GDP for eighteen rich countries. Forecasts made more than a year and a half before the end of the year they are about were of little value. Most of the useful news arrives later than that.",
+     "cite": "Isiklar and Lahiri (2007), *How Far Ahead Can We Forecast? Evidence from Cross-Country Surveys*, International Journal of Forecasting."
+    },
+    {
+     "title": "Recessions are nearly always a surprise",
+     "body": "Across 63 countries between 1992 and 2014, forecasts were cut in recession years, but too slowly to avoid large errors. Private and official forecasters were about equally late, so it isn't a fault of one kind of institution.",
+     "cite": "An, Jalles and Loungani (2018), *How Well Do Economists Forecast Recessions?*, International Finance."
+    },
+    {
+     "title": "A forecast is only as good as what it assumes",
+     "body": "Central bank staff take the future prices of oil, gas and power from the markets. When they went back over their recent errors on euro area inflation, wrong assumptions, above all about energy, explained about three quarters of them.",
+     "cite": "Chahad, Hofmann-Drahonsky, Meunier, Page and Tirpák (2022), *What Explains Recent Errors in the Inflation Projections of Eurosystem and ECB Staff?*, ECB Economic Bulletin, Issue 3."
+    }
+   ],
+   "sources": "Forecasts are the figures for Germany in the European Central Bank's Macroeconomic Projection Database, made by the Bundesbank in the joint June and December rounds since December 2001. Growth is adjusted for working days and worked out here from Eurostat's quarterly GDP. A miss is the distance between forecast and outcome, whichever way it went, averaged over the years for which both exist. The fixed guess is this site's own yardstick and nobody's forecast."
+  },
+  {
+   "kind": "case",
+   "id": "summer-imports",
+   "tab": "de-power",
+   "kicker": "Germany · Power and utilities",
+   "title": "Germany bought more power than it sold for three years. All of the difference came in the summer half of the year",
+   "dek": "In 2023 one of Europe's great sellers of electricity turned into a buyer, in the year that it closed its last reactors. It looked like a country that could no longer keep its own lights on. A country that is short of power runs short in winter. Germany did its extra buying between April and September.",
+   "from": "2008-01",
+   "to": "2026-10",
+   "stats": [
+    {
+     "value": "{v:POWERNET_Y@2017-01|num0a} TWh",
+     "label": "sold to neighbours beyond what was bought, 2017"
+    },
+    {
+     "value": "{v:POWERNET_Y@2024-01|num0a} TWh",
+     "label": "bought beyond what was sold, 2024"
+    },
+    {
+     "value": "{s:SUMMERTHREE|num0} of {s:NETTHREE|num0} TWh",
+     "label": "of the net buying of 2023 to 2025 fell between April and September"
+    },
+    {
+     "value": "{v:GASRAN@2024-01|pct0}",
+     "label": "of what gas stations could make in a year was made in 2024"
+    }
+   ],
+   "sections": [
+    {
+     "title": "The seller becomes a buyer",
+     "body": [
+      "For years Germany sold electricity to nearly everybody around it. In 2017 it sent out {v:POWEROUT_Y@2017-01|num0} terawatt-hours and took in {v:POWERIN_Y@2017-01|num0}. In 2024 it sent out {v:POWEROUT_Y@2024-01|num0} and took in {v:POWERIN_Y@2024-01|num0}.",
+      "The change came in 2023, and on 15 April that year the last three reactors were switched off. The two facts were soon joined with a *because*. There is something in it. Those reactors would have made power every hour of the day, and without them some had to come from elsewhere. But *elsewhere* could have been a German gas station. The question is why it was so often a foreign one."
+     ],
+     "chart": {
+      "title": "In and out",
+      "from": "2008-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "POWEROUT_Y",
+        "name": "Sold to neighbours, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       },
+       {
+        "id": "POWERIN_Y",
+        "name": "Bought from neighbours, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2023-01",
+        "label": "Last reactors close"
+       }
+      ],
+      "caption": "The lines cross in 2023. Selling had already been drifting down since 2015, and buying had been rising since 2017, well before the last reactors went.",
+      "link": [
+       "#de-power?s=trade",
+       "Germany power: trade with neighbours"
+      ]
+     }
+    },
+    {
+     "title": "Look at the calendar",
+     "body": [
+      "If a country can't make enough, it shows on the coldest, darkest evenings. That is when heaters, lamps and ovens are all on and the sun is no use. So a shortage has a season, and in Germany it is winter.",
+      "Now split the three buying years in two. From April to September, over 2023, 2024 and 2025, Germany bought {s:SUMMERTHREE|num0} terawatt-hours more than it sold. In the other months, winter included, buying and selling came out almost exactly even. The whole of the net buying happened in the half of the year when people need the least power."
+     ],
+     "chart": {
+      "title": "Summer half and winter half",
+      "kind": "bars",
+      "from": "2015-01",
+      "to": "2025-12",
+      "series": [
+       {
+        "id": "POWERSUMMER",
+        "name": "April to September, TWh",
+        "fmt": "num0",
+        "color": "var(--color-accent)"
+       },
+       {
+        "id": "POWERWINTER",
+        "name": "The other six months, TWh",
+        "fmt": "num0",
+        "color": "var(--color-cool)"
+       }
+      ],
+      "caption": "Above the line Germany bought more than it sold. The summer bars jump in 2023. The winter bars climb too, but only as far as nothing much.",
+      "link": [
+       "#de-power?s=trade",
+       "Germany power: trade with neighbours"
+      ]
+     },
+     "quote": "A shortage has a season. This one came at the wrong time of year."
+    },
+    {
+     "title": "The stations that stayed off",
+     "body": [
+      "Germany had stations that could have run instead. In 2024 its gas stations made {v:GASRAN@2024-01|pct0} of what they could have made by running all year, and its coal stations {v:COALRAN@2024-01|pct0}. An average hides the tight hours, and there were some. Over a summer there was plenty of room.",
+      "They stayed off because of what they cost. A gas station has to buy its gas and a coal station its coal, and both have to buy a permit for the carbon. A French reactor or a Norwegian dam has hardly any cost for one more hour. The European market is built to notice this. Every day a computer matches the bids of the whole region, and where the cables have room, the cheapest station runs, whichever flag it stands under. The German regulator said the same about 2024: it often paid to buy abroad instead of making power at home for more."
+     ]
+    },
+    {
+     "title": "The year it ran the other way",
+     "body": [
+      "The test of an explanation is whether it also works backwards. In 2022 it was France that was in trouble. Cracks caused by corrosion had been found in pipes at its reactors, and many were shut for checks. French power became scarce and very dear.",
+      "So the old direction turned round. Through every year since 2003 more electricity had crossed the border from France than to it. In 2022 Germany sent {v:POWERFRANCE@2022-01|num0a} terawatt-hours more than it received, some of it made from coal. Two years later the reactors were back and {v:POWERFRANCE@2024-01|num0} came the other way. In 2022 the cables covered a real shortage. In 2024 they carried a bargain. On the meter the two look the same."
+     ],
+     "chart": {
+      "title": "Across the Rhine",
+      "from": "2003-01",
+      "to": "2024-12",
+      "series": [
+       {
+        "id": "POWERFRANCE",
+        "name": "From France less to France, TWh a year",
+        "fmt": "num0",
+        "color": "var(--color-ok)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2022-01",
+        "label": "French reactors shut"
+       }
+      ],
+      "caption": "Above zero, power flows to Germany. The one dip below is the year of the French repairs.",
+      "link": [
+       "#de-power?s=trade",
+       "Germany power: trade with neighbours"
+      ]
+     }
+    },
+    {
+     "title": "What still worries people",
+     "body": [
+      "It would be too neat to stop there. Winter used to be when Germany had power to spare: {v:POWERWINTER@2016-01|num0a} terawatt-hours in the winter months of 2016. By 2024 that cushion was gone. Being even over six months leaves plenty of evenings when you are not, and on windless ones in November and December 2024 prices shot up. They shot up in southern Scandinavia too, where people asked why they should pay for a German decision.",
+      "They have a point. A cable shares out cheap power, and it shares out scarcity as well. Whoever sells to a neighbour with a problem has some of the problem. And a station that hardly runs earns little, and its owner may prefer to close it. Whether Germany will have enough on the worst evening of a bad winter is a serious question. The yearly trade balance just isn't the place where the answer is written."
+     ]
+    },
+    {
+     "title": "And then it changed again",
+     "body": [
+      "In the first ten months of 2026 Germany was close to even once more. From April to September it bought only {v:POWERSUMMER@2026-01|num0} terawatt-hours more than it sold, against {v:POWERSUMMER@2024-01|num0} two years before. No reactor had come back.",
+      "That is how you would expect a price to behave, and not how you would expect a shortage to. An import can mean *we can't* or *we needn't*. The figure at the border is the same for both. To tell them apart, ask when it was bought, and what was standing idle at the time."
+     ],
+     "chart": {
+      "title": "Month by month",
+      "from": "2019-01",
+      "to": "2026-10",
+      "series": [
+       {
+        "id": "POWERNET",
+        "name": "Bought less sold, TWh a month",
+        "fmt": "num1",
+        "color": "var(--color-accent)"
+       }
+      ],
+      "notes": [
+       {
+        "at": "2023-04",
+        "label": "Last reactors close"
+       }
+      ],
+      "caption": "The humps are summers. They are tall in 2023 and 2024, lower in 2025 and lower again in 2026.",
+      "link": [
+       "#de-power?s=trade",
+       "Germany power: trade with neighbours"
+      ]
+     }
+    }
+   ],
+   "lessons": [
+    {
+     "title": "Joining markets saves money on both sides of the cable",
+     "body": "The authors add up what Europe gains when its electricity markets are cleared together and not one by one. They find billions of euros a year still to be won, more than the trade was already worth. The gain comes from letting the cheaper station run.",
+     "cite": "Newbery, Strbac and Viehoff (2016), *The Benefits of Integrating European Electricity Markets*, Energy Policy."
+    },
+    {
+     "title": "Prices part when the cable is full",
+     "body": "More German wind and sun pushed French and German prices apart, because the power comes in a few hours and the cables can carry only so much. Clearing the two markets together pulled prices closer again.",
+     "cite": "Keppler, Phan and Le Pen (2016), *The Impacts of Variable Renewable Production and Market Coupling on the Convergence of French and German Electricity Prices*, The Energy Journal."
+    },
+    {
+     "title": "When power is made matters as much as what it costs",
+     "body": "Comparing power stations by their average cost for a unit is misleading, because a unit at noon in June and one on a winter evening are worth different amounts. The paper argues for counting the value of the hours as well. The same goes for a trade balance.",
+     "cite": "Joskow (2011), *Comparing the Costs of Intermittent and Dispatchable Electricity Generating Technologies*, American Economic Review."
+    }
+   ],
+   "sources": "Electricity made, traded and the size of power stations are from Eurostat. Trade counts what flowed through the cables, including power on its way to a third country, so it is larger than the figures for trades agreed that the German regulator publishes, though the balance is similar. The halves of the year, the balances and the share of possible output are worked out here; for the last of these, output before the stations' own use is set against net size, which makes the share slightly too high. The regulator's view of 2024 is in its yearly review of the electricity market."
+  }
+ ]
+}
